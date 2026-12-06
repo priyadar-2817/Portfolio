@@ -1015,6 +1015,20 @@ html[data-style="notebook"] .nb-sec-note{position:absolute;left:0;top:-30px;font
 html[data-style="notebook"] .nb-tag{position:absolute;z-index:5;right:22px;top:18px;background:#FFF7D6;color:#1D1A17;font-size:22px;padding:4px 12px 6px;transform:rotate(3deg);box-shadow:0 3px 8px rgba(0,0,0,.12)}
 html[data-style="notebook"] .nb-tag::before{content:"";position:absolute;left:50%;top:-9px;width:54px;height:16px;margin-left:-27px;background:rgba(245,207,92,.85);transform:rotate(-4deg)}
 html[data-style="notebook"] .scard-art{position:relative}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(20px,3vw,32px);margin-top:clamp(24px,4vw,40px)}
+.sp-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease}
+.sp-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
+.sp-art{position:relative;background:var(--accent);padding:clamp(22px,3.4vw,40px) clamp(22px,3.4vw,40px) 0;overflow:hidden}
+.sp-art .frame{border-radius:12px 12px 0 0;overflow:hidden;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.sp-art img{display:block;width:100%;height:auto}
+.sp-body{padding:clamp(20px,2.6vw,30px);display:flex;flex-direction:column;gap:10px;flex:1}
+.sp-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sp-meta{font-size:13px;color:var(--muted)}
+.sp-body h3{margin:4px 0 0}
+.sp-body p{color:var(--muted);margin:0}
+.sp-body .viewcase{margin-top:auto;padding-top:8px}
+@media (max-width:640px){html[data-style="notebook"] .sp-art .nb-tag{font-size:17px;right:12px;top:10px}}
+
 html[data-style="notebook"] body.lens-on .lens-tag,html[data-style="notebook"] .lens-tag{font-family:"Caveat",cursive;font-size:20px}
 /* hero wall: calmer */
 html[data-style="notebook"] .wall{transform:perspective(3200px) rotateX(4deg) rotateY(-3deg) rotateZ(-5deg)}
@@ -1151,7 +1165,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
 <header class="nav" id="nav">
   <a class="brand" href="#top" aria-label="Priyadarshi, back to top"><b>Priyadarshi</b><span>Product designer</span></a>
   <nav class="navlinks" aria-label="Primary">
-    <a href="#work">Work</a><a href="#craft">Craft</a><a href="#about">About</a>
+    <a href="#work">Work</a><a href="#side-projects">Side projects</a><a href="#craft">Craft</a><a href="#about">About</a>
   </nav>
   <div class="navtools">
     <span class="kwrap"><button class="pill" id="kBtn" aria-label="Open command menu"><kbd id="kKey">⌘K</kbd><span class="lbl">Menu</span></button></span>
@@ -1319,6 +1333,33 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
 
 
       </div>
+  </div>
+</section>
+
+<!-- SIDE PROJECTS -->
+<section class="sec" id="side-projects" aria-labelledby="spTitle">
+  <div class="wrap">
+    <div class="sec-head rv"><h2 id="spTitle">Side <em>projects</em></h2><p>Two things I built on my own time, to think through how AI agents should and shouldn't treat people.</p></div>
+    <div class="sp-grid">
+      <a class="sp-card rv" href="https://the-control-room-two.vercel.app/" target="_blank" rel="noopener" data-cursor="Open">
+        <div class="sp-art"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>the-control-room-two.vercel.app</span></div><img src="assets/side-control-room.webp" alt="The Control Room: a playground for agentic experience patterns" loading="lazy"></div><span class="nb-note nb-tag">64 patterns, all original</span></div>
+        <div class="sp-body">
+          <div class="sp-top"><span class="badge live">Side project · Live</span><span class="sp-meta">Interactive playground</span></div>
+          <h3>The Control Room</h3>
+          <p>An agent plans a team offsite, and you walk through 8 moments to see how it should behave at each one, and why. Behind it is a library of 64 agentic UX patterns, grouped by the six things people need when an agent works for them.</p>
+          <span class="viewcase">Open the playground <i>↗</i></span>
+        </div>
+      </a>
+      <a class="sp-card rv" href="https://agent-dark-patterns.vercel.app/" target="_blank" rel="noopener" data-cursor="Open">
+        <div class="sp-art"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>agent-dark-patterns.vercel.app</span></div><img src="assets/side-dark-patterns.webp" alt="Agent Dark Patterns: twelve ways AI agents mislead people" loading="lazy"></div><span class="nb-note nb-tag">spot the trick</span></div>
+        <div class="sp-body">
+          <div class="sp-top"><span class="badge live">Side project · Live</span><span class="sp-meta">Pattern inspector</span></div>
+          <h3>Agent Dark Patterns</h3>
+          <p>Twelve ways AI agents mislead people or quietly wear down their trust. Each one shows the trick in a chat, the bit of psychology it leans on, and how to design it better.</p>
+          <span class="viewcase">Inspect the patterns <i>↗</i></span>
+        </div>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -2921,9 +2962,12 @@ $("#wlPowered")?.addEventListener("change", e => $("#embFoot").hidden = !e.targe
 /* ======= Palette ======= */
 const CMDS = [
   { g: "01", l: "Read: Onboarding that stopped needing an engineer", k: "case", run: () => navTo("case-unified-api") },
-  { g: "02", l: "Open: Data Syncs, from the system's view to the customer's question", k: "case", run: () => navTo("case-observability") },
-  { g: "03", l: "Open: Logs, built for the moment something breaks", k: "case", run: () => navTo("case-logs") },
-  { g: "04", l: "Open: Embedded auth UI, designing for strangers", k: "case", run: () => navTo("case-auth") },
+  { g: "02", l: "Open: An AI agent that builds connectors, and knows when to ask", k: "case", run: () => navTo("case-connector") },
+  { g: "03", l: "Open: Data Syncs, from the system's view to the customer's question", k: "case", run: () => navTo("case-observability") },
+  { g: "04", l: "Open: Logs, built for the moment something breaks", k: "case", run: () => navTo("case-logs") },
+  { g: "05", l: "Open: Embedded auth UI, designing for strangers", k: "case", run: () => navTo("case-auth") },
+  { g: "↗", l: "Side project: The Control Room, agentic UX patterns", k: "link", run: () => window.open("https://the-control-room-two.vercel.app/", "_blank", "noopener") },
+  { g: "↗", l: "Side project: Agent Dark Patterns", k: "link", run: () => window.open("https://agent-dark-patterns.vercel.app/", "_blank", "noopener") },
   { g: "@", l: "Copy email address", k: "contact", run: copyEmail },
   { g: "◆", l: "Toggle thinking mode", k: "L", run: toggleLens },
   { g: "◐", l: "Switch light / dark theme", k: "theme", run: toggleTheme },
@@ -2932,7 +2976,7 @@ const CMDS = [
   { g: "#", l: "Go to: About", k: "section", run: () => goSection("about") },
   { g: "#", l: "Go to: Contact", k: "section", run: () => goSection("contact") }
 ];
-if (CONFIG.linkedin) CMDS.splice(6, 0, { g: "in", l: "Open LinkedIn", k: "link", run: () => window.open(CONFIG.linkedin, "_blank", "noopener") });
+if (CONFIG.linkedin) CMDS.splice(8, 0, { g: "in", l: "Open LinkedIn", k: "link", run: () => window.open(CONFIG.linkedin, "_blank", "noopener") });
 if (CONFIG.resume) CMDS.splice(6, 0, { g: "CV", l: "Open résumé", k: "link", run: () => window.open(CONFIG.resume, "_blank", "noopener") });
 function goSection(id) { navTo(id); }
 const pal = $("#palette"), pin = $("#palInput"), plist = $("#palList"); let palItems = [], palIdx = 0, lastFocus = null;
@@ -2970,7 +3014,7 @@ if (curHash().startsWith("case-")) showCase(curHash());
 (() => {
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   const sprog = $("#sprog"), dots = $("#sdots");
-  const SECS = [["top", "Intro"], ["work", "Work"], ["craft", "Craft"], ["writing", "Writing"], ["about", "About"], ["contact", "Contact"]];
+  const SECS = [["top", "Intro"], ["work", "Work"], ["side-projects", "Side projects"], ["craft", "Craft"], ["writing", "Writing"], ["about", "About"], ["contact", "Contact"]];
   SECS.forEach(([id, l]) => { const a = document.createElement("a"); a.href = "#" + id; a.dataset.l = l; a.setAttribute("aria-label", "Go to " + l); dots.append(a); });
   function wayfind() {
     const h = document.documentElement, p = h.scrollTop / ((h.scrollHeight - h.clientHeight) || 1);
