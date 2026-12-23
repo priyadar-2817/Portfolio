@@ -18,7 +18,7 @@ SCREEN NAMES BY PROJECT
 01 Three products, one spine   picker, detail, index, activity, before3
 02 Unified API                 dashboard, connect, accounts, quickstart
 03 Data Syncs                  real screens already in place (syncs-*.webp)
-04 KFin DIGIX                  digix
+05 KFin Digix                  dgx-*.webp (exported from the Digix case study Figma file)
 05 SuperBeings                 review
 
 Each placeholder image has a small "PLACEHOLDER · name.webp" tag in the

@@ -659,6 +659,30 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .tip button:hover{background:var(--surface-2)}
 @media (prefers-reduced-motion: reduce){.sec-head h2.mask,.writing-top h2.mask,.contact h2.mask{clip-path:none;transform:none}}
 
+/* Digix case study */
+.case-hero h1 em.nowrap{white-space:nowrap}
+.case[data-route="case-digix"] .case-hero h1{max-width:none}
+.dgx-note{padding:16px 20px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--surface);font-weight:500;max-width:480px}
+.dgx-h{font-size:clamp(28px,3vw,40px);line-height:1.1;letter-spacing:-.02em;font-weight:700;margin:16px 0 20px;padding-top:32px;border-top:1px solid var(--line)}
+.dgx-note{text-wrap:balance}
+.dgx-move{margin-top:48px}
+.dgx-move h3{font-size:clamp(20px,2vw,26px);line-height:1.2;margin:0 0 8px;font-weight:600}
+.dgx-move>p{max-width:64ch;margin:0 0 20px;color:color-mix(in srgb,var(--ink) 84%,var(--muted))}
+.dgx-learn{margin-top:40px}.dgx-learn p{margin-bottom:14px}.dgx-learn p:last-child{margin-bottom:0}
+.dgx-early{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
+.dgx-early figcaption b{display:block;color:var(--ink);font-weight:600;font-size:16px}
+.dgx-early figure,.dgx-phones figure{margin:0}
+.dgx-early figcaption,.dgx-phones figcaption{font-size:14px;color:var(--muted);margin-top:12px}
+.dgx-early .sw{aspect-ratio:auto}
+.dgx-pair{display:grid;gap:20px}
+.dgx-phones{display:grid;grid-template-columns:repeat(3,minmax(0,250px));gap:clamp(16px,3vw,40px)}
+.dgx-phones .sw{background:transparent;overflow:visible}
+.dgx-phones img{filter:drop-shadow(0 24px 30px rgba(10,6,2,.35))}
+.dgx-app{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}.dgx-app figcaption{margin-top:28px;line-height:1.5}.dgx-app figcaption b{display:block;color:var(--ink);font-weight:600;font-size:16px;margin:2px 0}.dgx-app .n{display:block;font-family:var(--mono);font-size:12px;color:var(--accent)}.dgx-appcap{margin-top:72px}
+.dgx-try{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.dgx-try>div{border:1px solid var(--line);border-radius:20px;background:var(--surface);padding:24px;display:grid;gap:16px;align-content:space-between;justify-items:start}
+.dgx-try1{grid-template-columns:1fr;margin-top:24px}.dgx-try1>div{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px 32px}.dgx-try b{font-weight:600}.dgx-try p{margin:4px 0 0;color:var(--muted)}
+@media (max-width:760px){.dgx-try1{margin-top:40px}.dgx-try1>div{grid-template-columns:1fr}.dgx-early,.dgx-try{grid-template-columns:1fr}.dgx-app.dgx-phones{grid-template-columns:repeat(4,72%)}.dgx-app figcaption{margin-top:16px}.dgx-phones{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:24px}.dgx-phones figure{scroll-snap-align:start}.dgx-phones img{filter:none}}
 /* ===== v4: case study system ===== */
 ::view-transition-group(case-art){animation-duration:.75s;animation-timing-function:cubic-bezier(.2,.75,.2,1)}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
@@ -940,7 +964,7 @@ h2.miss{opacity:.4;display:block;width:max-content;max-width:100%}
 @media (max-width:640px){.case-bar [data-open-palette]{display:none}}
 [hidden]{display:none!important}
 .cursor{display:none!important}
-.dx-from{font-size:13px;color:var(--accent);text-decoration:none;margin-top:auto}.dx-from:hover{text-decoration:underline}
+.dx-from{font-size:13px;color:var(--accent);text-decoration:none;margin-top:auto}a.dx-from:hover{text-decoration:underline}.dx-plain{color:var(--muted)}
 .dx-run{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:8px;align-items:flex-start;width:100%}
 .dx-pill{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;transition:background .3s,color .3s}
 .dx-pill.warn{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}.dx-pill.ok{background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok)}
@@ -1221,7 +1245,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
   <div class="wrap">
     <div class="sec-head rv">
       <h2 id="workTitle">Selected <em>work</em></h2>
-      <p>Five projects. Each one opens into the full story: the problem, the trade-offs and the real screens.</p>
+      <p>Five projects. Each one opens into the full story: the problem, the trade-offs and the screens.</p>
     </div>
     <div class="stack" id="stack" data-lens-title="Serial position effect" data-lens="People remember the first and last items in a list best. The flagship case leads, and a strong one closes.">
 
@@ -1314,20 +1338,20 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
       <article class="scard" style="--i:5">
         <div class="scard-in">
           <div class="scard-copy">
-            <div class="scard-top"><span class="idx">05 / 05</span><span class="badge live">Live in production</span></div>
-            <span class="co">KNIT · EMBEDDED AUTH UI</span>
-            <h3>Designing for strangers in someone else's product</h3>
-            <p>A white-labelled flow that 30+ SaaS products embed so their customers can connect apps. The redesign puts the choice about data before the request for access.</p>
-            <div class="outcomes"><span><b>30+</b> SaaS products embed it</span><span><b>Scope</b> chosen before connecting</span></div>
-            <div class="tags"><span>Embedded UI</span><span>White-label</span></div>
-            <span class="viewcase">Open project <i>→</i></span>
+            <div class="scard-top"><span class="idx">05 / 05</span><span class="badge">Web and phone</span></div>
+            <span class="co">KFINTECH · DIGIX</span>
+            <h3>An automated builder for compliance reports</h3>
+            <p>Operations teams at asset management companies used to email KFintech and wait for every report. Digix lets them build their own.</p>
+            <div class="outcomes"><span><b>~3–7 min</b> per report, from about half a day</span><span><b>Self-serve</b> for AMCs</span></div>
+            <div class="tags"><span>Fintech</span><span>Reporting</span><span>Compliance</span></div>
+            <span class="viewcase">Open case study <i>→</i></span>
           </div>
-          <div class="scard-art" style="--tint:#2B4A4F">
-            <div class="layer l1" data-depth="-40" style="left:10%;top:12%;width:84%"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>app.acme.com · Integrate with Knit</span></div><div class="sw" data-screen="auScopeFields"></div></div></div>
-            <div class="layer l2 nb-extra" data-depth="-20"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>app.acme.com · Integrate with Knit</span></div><div class="sw" data-screen="auSuccess"></div></div></div>
-            <span class="art-note">Real screens, sample data</span>
+          <div class="scard-art" style="--tint:#1B2B4B">
+            <div class="layer l1" data-depth="-40" style="left:8%;top:12%;width:86%"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Home</span></div><div class="sw" data-screen="dgxV2Home"></div></div></div>
+            <div class="layer l2 nb-extra" data-depth="-20"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Report builder</span></div><div class="sw" data-screen="dgxV2Builder"></div></div></div>
+            <span class="art-note">Sample data</span>
           </div>
-          <a class="cover" href="#case-auth" data-cursor="Open" aria-label="Open project 05"></a>
+          <a class="cover" href="#case-digix" data-cursor="Read" aria-label="Open case study 05"></a>
         </div>
       </article>
 
@@ -1393,10 +1417,10 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
           <button type="button" class="dx-help" id="dxHelpBtn" aria-expanded="false">How do I find my subdomain? <i>▾</i></button>
           <p class="dx-helptext" id="dxHelp" hidden>It's the first part of the address you use for Freshdesk. In acme.freshdesk.com, it's “acme”.</p>
           <div class="dx-input"><input id="dxSub" placeholder="acme" autocomplete="off"><span>.freshdesk.com</span></div></div></div>
-        <a class="dx-from" href="#case-auth">From the auth UI case study →</a></div>
+        <span class="dx-from dx-plain">From Knit's embedded auth UI</span></div>
       <div class="cbox rv"><span class="eyebrow"><span>05 · Auth UI</span><span>type</span></span><h4>A button that waits</h4><p>Submit stays off until both fields are filled, so nobody sends half a set of credentials and waits for an error.</p>
         <div class="cstage"><div class="dx-form"><input id="dxA" placeholder="Subdomain" autocomplete="off"><input id="dxB" placeholder="API key" autocomplete="off" type="password"><button type="button" class="dx-submit" id="dxSubmit" disabled>Submit</button></div></div>
-        <a class="dx-from" href="#case-auth">From the auth UI case study →</a></div>
+        <span class="dx-from dx-plain">From Knit's embedded auth UI</span></div>
       <div class="cbox rv"><span class="eyebrow"><span>06 · Auth UI</span><span>click</span></span><h4>Some fields can't be switched off</h4><p>End users choose what to share, but a few fields are needed for the integration to work. Those stay on, and say why.</p>
         <div class="cstage"><div class="dx-scope" id="dxScope">
           <label class="dx-check locked"><span>Ticket ID</span><input type="checkbox" checked aria-disabled="true"><i>Required</i></label>
@@ -1404,7 +1428,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
           <label class="dx-check"><span>Requester</span><input type="checkbox"></label>
           <small id="dxScopeMsg">Try unticking Ticket ID.</small>
         </div></div>
-        <a class="dx-from" href="#case-auth">From the auth UI case study →</a></div>
+        <span class="dx-from dx-plain">From Knit's embedded auth UI</span></div>
     </div>
   </div>
 </section>
@@ -1849,6 +1873,68 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
     </div>
   </div>
 </template>
+<template id="tpl-dgx-early">
+  <div class="vis">
+    <div class="vis-cap"><span>Early report builder layouts</span></div>
+    <div class="dgx-early">
+      <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout1"></div></div><figcaption><b>1 · Values on top, dimensions at the side</b>Every option is on show, and you drag what you need into the boxes.</figcaption></figure>
+      <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout2"></div></div><figcaption><b>2 · One list with a switch</b>Values and dimensions share a list. What you've picked stays visible and can be removed.</figcaption></figure>
+      <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout3"></div></div><figcaption><b>3 · Two lists facing each other</b>Each list sits above its own box, with dates and conditions between them.</figcaption></figure>
+      <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout4"></div></div><figcaption><b>4 · Everything on one page</b>Calendars and saved presets are open too, so nothing is hidden behind a click.</figcaption></figure>
+    </div>
+    <div class="dgx-move dgx-learn"><h3>Why we moved on</h3><p>As a team, we started with drag and drop. Sketching it out showed us where it got confusing. Say you dropped four report values into one box and three dimensions into the other. Was AUM being measured by city, by investor type or by plan? What about inflows? Nothing on the screen told you which value went with which dimension.</p><p>We looked at how other reporting tools handled it, and after the whiteboard rounds and low-fidelity layouts the answer was clear. Common reports became templates. For anything else, people followed steps they'd know from other tools: pick the values, group the rows, add filters, then set the period. A preview of the rows sat beside the steps. That's the version in the next section.</p></div>
+  </div>
+</template>
+<template id="tpl-dgx-v2">
+  <div class="vis">
+    <div class="vis-cap"><span>The original web app</span><span>Scroll to step through</span></div>
+    <div class="scrolly" style="--steps:4" data-scrolly>
+      <div class="scrolly-in">
+        <div class="steps">
+          <div class="step on"><span class="n">HOME</span><b>What needs you today</b><span>Filings that are due, audit queries and finished reports sit at the top. Total assets are split by asset class underneath.</span></div>
+          <div class="step"><span class="n">BUILD</span><b>Make your own report</b><span>Pick the values, group the rows, add filters and a period. A preview of the rows sits beside them.</span></div>
+          <div class="step"><span class="n">SCHEDULE</span><b>Let it arrive by email</b><span>Choose how often it runs and who gets it, and nobody has to ask for it again.</span></div>
+          <div class="step"><span class="n">AUDIT</span><b>See what's holding things up</b><span>Each report shows how far it has got, and whether KFintech or the AMC has the next step.</span></div>
+        </div>
+        <div class="sc-stage"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix</span></div>
+          <div class="sc-screens" style="aspect-ratio:1366/768"><div class="sw on" data-screen="dgxV2Home"></div><div class="sw" data-screen="dgxV2Builder"></div><div class="sw" data-screen="dgxV2Schedule"></div><div class="sw" data-screen="dgxV2Audit"></div></div>
+        </div><div class="sc-progress"><i></i></div></div>
+      </div>
+    </div>
+    <div class="dgx-try dgx-try1"><div><div><b>Click through the web app</b><p>Try this: open Report Builder, pick AUM &amp; flows by scheme, run it, then schedule it. It's a Figma prototype, not the live product.</p></div><a class="btn primary" href="https://www.figma.com/proto/mcp7BNRD3lXPZF7AjG8rVf/Digix-case-study?page-id=42-1028&amp;node-id=42-1226&amp;starting-point-node-id=42-1226&amp;scaling=scale-down" target="_blank" rel="noopener">Open the prototype <span class="arr">→</span></a></div></div>
+    <div class="vis-cap dgx-appcap"><span>The original phone app (designed for iPhone)</span><span><a href="https://apps.apple.com/in/app/digix/id1581729142" target="_blank" rel="noopener">See it on the App Store</a></span></div>
+    <div class="dgx-phones dgx-app">
+      <figure><div class="sw" data-screen="dgxAppHome"></div><figcaption><span class="n">HOME</span><b>Where the money sits</b>Total assets, inflows and outflows first, then a chart and schemes for each asset class.</figcaption></figure>
+      <figure><div class="sw" data-screen="dgxAppReports"></div><figcaption><span class="n">GENERATE</span><b>A report in two choices</b>For a regulatory report, you pick the type and the year.</figcaption></figure>
+      <figure><div class="sw" data-screen="dgxAppMap"></div><figcaption><span class="n">EXPLORE</span><b>Assets on a map</b>Pins mark where the assets are. Swipe the cards to see each state.</figcaption></figure>
+      <figure><div class="sw" data-screen="dgxAppScheduled"></div><figcaption><span class="n">REPORTS</span><b>What's still to come</b>Scheduled reports show their status, and the details open from below.</figcaption></figure>
+    </div>
+  </div>
+</template>
+<template id="tpl-dgx-now">
+  <div class="vis">
+    <h3 class="dgx-h">The redesigns</h3>
+    <p class="dgx-note">These screens are my own exploration. They haven't shipped, and the figures in them are illustrative.</p>
+    <div class="dgx-move"><h3>I'd start Home with one number</h3><p>The original put total assets under three alerts and three smaller numbers. I'd lead with them, next to a short list of what needs doing today.</p><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Home</span></div><div class="sw" data-screen="dgxHome"></div></div></div>
+    <div class="dgx-move"><h3>I'd keep every choice in view</h3><p>The original opened one step at a time. I'd keep them all open beside the preview, so a wrong grouping is easier to spot.</p><div class="dgx-pair"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Report builder</span></div><div class="sw" data-screen="dgxBuilder"></div></div></div></div>
+    <div class="dgx-move"><h3>I'd put the error ahead of the checklist</h3><p>Instead of listing all 12 checks together, I'd pull out the one that must be fixed and show both figures, the gap and the fix.</p><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Checks before filing</span></div><div class="sw" data-screen="dgxChecks"></div></div></div>
+    <div class="dgx-move"><h3>Phone screens (designed for iPhone)</h3><p>Generate opens with the next due filing already filled in. The map shades each state by its share of assets, where the old one used overlapping pins.</p>
+      <div class="dgx-phones"><figure><div class="sw" data-screen="dgxIosHome"></div><figcaption>Home</figcaption></figure><figure><div class="sw" data-screen="dgxIosMap"></div><figcaption>Assets by state</figcaption></figure><figure><div class="sw" data-screen="dgxIosGenerate"></div><figcaption>Generate, filled in</figcaption></figure></div></div>
+  </div>
+</template>
+<template id="tpl-dgx-credit">
+  <div class="vis"><p class="q-note">Maps: <a href="https://www.npmjs.com/package/@svg-maps/india" target="_blank" rel="noopener">@svg-maps/india</a>, adapted, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p></div>
+</template>
+<template id="tpl-dgx-try">
+  <div class="vis">
+    <div class="vis-cap"><span>Clickable prototypes</span><span>Opens in Figma</span></div>
+    <div class="dgx-try">
+      <div><div><b>Web</b><p>Try this: start a new report, run it, then schedule it.</p></div><a class="btn primary" href="https://www.figma.com/proto/mcp7BNRD3lXPZF7AjG8rVf/Digix-case-study?page-id=59-1028&amp;node-id=60-1141&amp;starting-point-node-id=60-1141&amp;scaling=scale-down" target="_blank" rel="noopener">Open the web prototype <span class="arr">→</span></a></div>
+      <div><div><b>Phone (designed for iPhone)</b><p>Try this: tap Generate, then make the MCR SEBI report.</p></div><a class="btn primary" href="https://www.figma.com/proto/mcp7BNRD3lXPZF7AjG8rVf/Digix-case-study?page-id=79-1028&amp;node-id=80-1201&amp;starting-point-node-id=80-1201&amp;scaling=scale-down" target="_blank" rel="noopener">Open the phone prototype <span class="arr">→</span></a></div>
+    </div>
+    <p class="q-note">Both start on Home. The main paths work, but not every button does.</p>
+  </div>
+</template>
 <template id="tpl-au-ctx">
   <div class="vis">
     <div class="vis-cap"><span>Three parties, one flow</span><span>Who does what</span></div>
@@ -2263,6 +2349,25 @@ const CONFIG = {
     logsV3Ask: "assets/logs-v3-ask.webp",
     logsV3Load: "assets/logs-v3-loading.webp",
     logsV3Answer: "assets/logs-v3-answer.webp",
+    /* Digix case study: V2 = the original, recreated. The others = what I'd change now. */
+    dgxV2Home: "assets/dgx-v2-home.webp",
+    dgxV2Builder: "assets/dgx-v2-builder.webp",
+    dgxV2Schedule: "assets/dgx-v2-schedule.webp",
+    dgxV2Audit: "assets/dgx-v2-audit.webp",
+    dgxAppHome: "assets/dgx-app-home.webp",
+    dgxAppReports: "assets/dgx-app-reports.webp",
+    dgxAppMap: "assets/dgx-app-map.webp",
+    dgxAppScheduled: "assets/dgx-app-scheduled.webp",
+    dgxHome: "assets/dgx-home.webp",
+    dgxBuilder: "assets/dgx-builder.webp",
+    dgxChecks: "assets/dgx-checks.webp",
+    dgxIosHome: "assets/dgx-ios-home.webp",
+    dgxIosMap: "assets/dgx-ios-map.webp",
+    dgxIosGenerate: "assets/dgx-ios-generate.webp",
+    dgxLayout1: "assets/dgx-layout-1.webp",
+    dgxLayout2: "assets/dgx-layout-2.webp",
+    dgxLayout3: "assets/dgx-layout-3.webp",
+    dgxLayout4: "assets/dgx-layout-4.webp",
     /* Auth UI case study: real screens */
     auTrust: "assets/au-trust.webp",
     auCategory: "assets/au-category.webp",
@@ -2401,7 +2506,7 @@ curl https://api.getknit.dev/v1.0/hris/employees \\
     <div class="s-card"><table class="s-table"><tr><th>Employee</th><th>Manager</th><th>Self review</th><th>Manager review</th><th>Progress</th></tr>
       ${[["Ananya R.","Vikram S.","ok","Submitted","run","In progress",70],["Rohan M.","Vikram S.","ok","Submitted","ok","Submitted",100],["Meera K.","Priya N.","ok","Submitted","wait","Not started",35],["Arjun T.","Priya N.","wait","Due in 2 days","wait","Not started",10]].map(r => `<tr><td><span class="s-app"><span class="avatar" style="background:#C98BA0">${r[0][0]}</span>${r[0]}</span></td><td>${r[1]}</td><td>${st(r[2], r[3])}</td><td>${st(r[4], r[5])}</td><td><div style="width:120px;height:6px;border-radius:3px;background:#EEF0F4"><div style="width:${r[6]}%;height:100%;border-radius:3px;background:#D9577A"></div></div></td></tr>`).join("")}</table></div></div></div>`
 };
-const SCREEN_NAMES = { heroDash:"Dashboard · insights", heroAccounts:"Integrated accounts", heroOrgs:"Organizations · health", heroAlerts:"Alert management", heroAlertLog:"Alerts · activity", heroAlertEdit:"Alert · threshold & recipients", heroValidation:"Data validation · AI rule", heroWelcome:"Workspace setup", heroApps:"App management", heroOauth:"App management · OAuth", obOldSc:"Old onboarding · categories", obOldSa1:"Old onboarding · sync required", obOldSync:"Old onboarding · sync setup steps", obNewApis:"New onboarding · select APIs", obNewTest:"New onboarding · setup and test", obNewTested:"New onboarding · first test call", obNewSync:"New onboarding · optional sync setup", obNewSummary:"New onboarding · summary", obNewEmbed:"New onboarding · embed", logsEx1:"Logs exploration 01 · table first", logsEx2:"Logs exploration 02 · filter and inspect", logsEx3:"Logs exploration 03 · organization groups", syncsExA:"Syncs exploration A · table-first", syncsExB:"Syncs exploration B · split view", syncsExC:"Syncs exploration C · record page", auTrust:"Auth UI · trust screen", auCategory:"Auth UI · categories", auApps:"Auth UI · apps", auCreds:"Auth UI · credentials", auScopeOff:"Auth UI · scope", auScope:"Auth UI · scope", auScopeFields:"Auth UI · field scope", auMapEmpty:"Auth UI · map fields", auMapDone:"Auth UI · fields mapped", auStatus:"Auth UI · app status", auSuccess:"Auth UI · connected", auFailed:"Auth UI · connection failed", auPersonalize:"Personalize settings", auPersonalizeCode:"Personalize settings · code", logsV1:"Logs v1", logsV2:"Logs v2 · table", logsV2Filter:"Logs v2 · filter", logsV2Error:"Logs v2 · error details", logsV3Ask:"Logs v3 · Ask AI", logsV3Load:"Logs v3 · agent panel", logsV3Answer:"Logs v3 · agent answer", dashboard:"Unified API · Dashboard", accounts:"Integrated accounts", syncs:"Data syncs", activity:"Unified activity", before3:"Before: three products", picker:"Onboarding · pick a path", connect:"White-label connect", detail:"Live object detail", index:"Live objects index", quickstart:"Quickstart", digix:"DIGIX · Scheduler", review:"SuperBeings · Review cycle", syncsOldList:"Syncs v1 · list", syncsOldJob:"Syncs v1 · job", syncsOldRun:"Syncs v1 · run", syncsNewList:"Syncs v2 · list", syncsNewJob:"Syncs v2 · job", syncsNewRun:"Syncs v2 · run", syncsNewRecord:"Syncs v2 · record", syncsExAll:"Explored · all runs table", syncsExPanel:"Explored · side panel", syncsCropList:"Syncs v1 · list detail", syncsCropJob:"Syncs v1 · job detail", syncsCropRun:"Syncs v1 · run detail", syncsBaOld:"Syncs v1 · records table", syncsBaNew:"Syncs v2 · records table", ccStart:"Custom connector · start", ccConfirm:"Custom connector · confirm the app", ccApis:"Custom connector · pick APIs", ccDocs:"Custom connector · docs source", ccFindings:"Custom connector · endpoints found", ccMapping:"Custom connector · field mapping", ccBuilt:"Custom connector · built", ccAuth:"Custom connector · test credentials", ccTesting:"Custom connector · testing", ccPublished:"Custom connector · published", ccAppsCustom:"App management · custom connector", ccAppsDraft:"App management · draft connector", ccInput:"Custom connector · agent needs input", ccDocsFail:"Custom connector · web search failed", ccUnmapped:"Custom connector · unmapped field", ccTestFail:"Custom connector · test failed" };
+const SCREEN_NAMES = { dgxV2Home:"Original Digix · Home", dgxV2Builder:"Original Digix · report builder", dgxV2Schedule:"Original Digix · schedule a report", dgxV2Audit:"Original Digix · audit", dgxAppHome:"Original Digix phone app · Home", dgxAppReports:"Original Digix phone app · regulatory reports", dgxAppMap:"Original Digix phone app · assets on a map", dgxAppScheduled:"Original Digix phone app · scheduled reports", dgxHome:"Digix · Home", dgxBuilder:"Digix · report builder with live preview", dgxChecks:"Digix · checks before filing", dgxIosHome:"Digix for iPhone · Home", dgxIosMap:"Digix for iPhone · assets by state", dgxIosGenerate:"Digix for iPhone · make a report", dgxLayout1:"Early report builder layout, values on top and dimensions at the side", dgxLayout2:"Early report builder layout, one list with a switch", dgxLayout3:"Early report builder layout, two lists facing each other", dgxLayout4:"Early report builder layout, everything on one page", heroDash:"Dashboard · insights", heroAccounts:"Integrated accounts", heroOrgs:"Organizations · health", heroAlerts:"Alert management", heroAlertLog:"Alerts · activity", heroAlertEdit:"Alert · threshold & recipients", heroValidation:"Data validation · AI rule", heroWelcome:"Workspace setup", heroApps:"App management", heroOauth:"App management · OAuth", obOldSc:"Old onboarding · categories", obOldSa1:"Old onboarding · sync required", obOldSync:"Old onboarding · sync setup steps", obNewApis:"New onboarding · select APIs", obNewTest:"New onboarding · setup and test", obNewTested:"New onboarding · first test call", obNewSync:"New onboarding · optional sync setup", obNewSummary:"New onboarding · summary", obNewEmbed:"New onboarding · embed", logsEx1:"Logs exploration 01 · table first", logsEx2:"Logs exploration 02 · filter and inspect", logsEx3:"Logs exploration 03 · organization groups", syncsExA:"Syncs exploration A · table-first", syncsExB:"Syncs exploration B · split view", syncsExC:"Syncs exploration C · record page", auTrust:"Auth UI · trust screen", auCategory:"Auth UI · categories", auApps:"Auth UI · apps", auCreds:"Auth UI · credentials", auScopeOff:"Auth UI · scope", auScope:"Auth UI · scope", auScopeFields:"Auth UI · field scope", auMapEmpty:"Auth UI · map fields", auMapDone:"Auth UI · fields mapped", auStatus:"Auth UI · app status", auSuccess:"Auth UI · connected", auFailed:"Auth UI · connection failed", auPersonalize:"Personalize settings", auPersonalizeCode:"Personalize settings · code", logsV1:"Logs v1", logsV2:"Logs v2 · table", logsV2Filter:"Logs v2 · filter", logsV2Error:"Logs v2 · error details", logsV3Ask:"Logs v3 · Ask AI", logsV3Load:"Logs v3 · agent panel", logsV3Answer:"Logs v3 · agent answer", dashboard:"Unified API · Dashboard", accounts:"Integrated accounts", syncs:"Data syncs", activity:"Unified activity", before3:"Before: three products", picker:"Onboarding · pick a path", connect:"White-label connect", detail:"Live object detail", index:"Live objects index", quickstart:"Quickstart", digix:"DIGIX · Scheduler", review:"SuperBeings · Review cycle", syncsOldList:"Syncs v1 · list", syncsOldJob:"Syncs v1 · job", syncsOldRun:"Syncs v1 · run", syncsNewList:"Syncs v2 · list", syncsNewJob:"Syncs v2 · job", syncsNewRun:"Syncs v2 · run", syncsNewRecord:"Syncs v2 · record", syncsExAll:"Explored · all runs table", syncsExPanel:"Explored · side panel", syncsCropList:"Syncs v1 · list detail", syncsCropJob:"Syncs v1 · job detail", syncsCropRun:"Syncs v1 · run detail", syncsBaOld:"Syncs v1 · records table", syncsBaNew:"Syncs v2 · records table", ccStart:"Custom connector · start", ccConfirm:"Custom connector · confirm the app", ccApis:"Custom connector · pick APIs", ccDocs:"Custom connector · docs source", ccFindings:"Custom connector · endpoints found", ccMapping:"Custom connector · field mapping", ccBuilt:"Custom connector · built", ccAuth:"Custom connector · test credentials", ccTesting:"Custom connector · testing", ccPublished:"Custom connector · published", ccAppsCustom:"App management · custom connector", ccAppsDraft:"App management · draft connector", ccInput:"Custom connector · agent needs input", ccDocsFail:"Custom connector · web search failed", ccUnmapped:"Custom connector · unmapped field", ccTestFail:"Custom connector · test failed" };
 
 const scaleQueue = new Set();
 const ro = new ResizeObserver(entries => entries.forEach(e => fit(e.target)));
@@ -2606,6 +2711,41 @@ const CASES = [
     ]
   },
   {
+    id: "case-digix", n: "05", tint: "#1B2B4B", depth: "Full case study",
+    real: "The original web app. The figures in the screens are illustrative.",
+    kicker: "Case study 05 · KFintech · Digix · 2021", crumb: "05 · KFintech · Digix",
+    title: "An automated builder for <em class='nowrap'>compliance reports</em>",
+    lede: "Digix lets asset management companies (AMCs) build their own regulatory and business reports, which they used to request from KFintech by email.",
+    cover: { main: "dgxV2Home", url: "Digix · Home" },
+    tldr: { role: "Dedicated designer, web app. Co-designed the phone app.", team: "3-person UX team, KFintech's first in-house", timeline: "January to March 2021, 3 months from research to final designs. Live around the end of 2021", industry: "Fintech · Mutual funds", problem: "When an AMC needed a report, someone from its operations team emailed KFintech and waited.", result: "Making a report took about 3 to 7 minutes from start to finish, down from around half a day" },
+    chapters: [
+      { name: "Summary", head: "From an email to a screen",
+        body: ["KFin Technologies (KFintech) keeps the investor records for many of India's mutual funds. When an asset management company (AMC) needed a report, someone from its operations team emailed KFintech and waited. Digix replaced the email with a report builder they could use themselves.", "I was one of three people on KFintech's first in-house UX team. Digix went live around the end of 2021. This page covers what we built then, and what I would change now."] },
+      { name: "The problem", head: "The clock started when somebody read the email",
+        body: ["KFintech ran each report on legacy systems. Some took 20 to 30 minutes to run, and nothing started until somebody had read the email. From request to finished file, a report could take around half a day. If a filing deadline was close, the wait mattered.", "In January 2022, KFintech served <a href=\"https://www.freepressjournal.in/amp/business/kfin-technologies-files-drhp-for-rs-2400-cr-ipo\" target=\"_blank\" rel=\"noopener\">25 of India's 42 AMCs</a>.", "A new R&D team was building a data lake and moving KFintech to the cloud. The data was about to become easy to reach. What was missing was a way for people outside the data team to use it."] },
+      { name: "My role", head: "The dedicated designer in a team of three",
+        body: ["I was the dedicated designer on KFintech's first in-house UX team, from sketches to approved high-fidelity screens. Of my two teammates, one worked on design with me and the other also wrote much of the front end.", "On the web app I worked most on home, reports and audit. I also co-designed the phone app (designed for iPhone), which shipped. We had two fixed limits: the design system, and the report formats SEBI prescribes."] },
+      { name: "Research", head: "Three months from research to final designs",
+        body: ["We started with how a request moved through KFintech, from the first email to the finished file. The chief data officer walked us through it and approved the final designs. The core team also showed the finished designs to people at the AMCs, to check they solved the problem.", "Research to final designs took 3 months, from January to March 2021. Then came a prototype in code, which every team involved had to check."] },
+      { name: "The hard part", head: "Combine anything, get one exact format",
+        body: ["Every report crossed two lists. Dimensions were things like city, state, asset class and investor type. Report values were things like total assets (AUM), inflows, transfers between schemes (STP) and regular withdrawals (SWP). People could pick one or several from each list, so a report could be anything by anything: AUM by city, or STP and SWP amounts by state and asset class. KFintech promotes Digix as having <a href=\"https://www.youtube.com/watch?v=m0RmRwiPips\" target=\"_blank\" rel=\"noopener\">12+ metrics and 10+ dimensions</a>.", "The output had no such freedom. A regulatory report has to match the structure SEBI sets, or it fails compliance. So the report builder had to let people combine almost anything, then produce a file in one exact format.", "No front end existed before this, so we started from ideas we'd discussed on a whiteboard. You'd drop report values into one box and dimensions into another, set the conditions and the dates, and generate the report. The four early layouts below all follow that idea."],
+        custom: ["tpl-dgx-early"] },
+      { name: "What shipped", head: "Filters, schedules and a map",
+        body: ["People could pick their own filters, save them, schedule reports to arrive by email, and see assets by state and city. KFintech still describes these on its <a href=\"https://www.kfintech.com/my/digix\" target=\"_blank\" rel=\"noopener\">Digix page</a>.", "Digix is only open to AMCs and KFintech staff, and I left in 2022, so I can't show the live web app. The phone app is still listed on the App Store. The details below are from what shipped, and the figures in the screens are illustrative."],
+        custom: ["tpl-dgx-v2"] },
+      { name: "Prototype", head: "Try the redesign",
+        body: ["This is how I'd build Digix now, not the version that shipped. What I changed, and why, comes right after."],
+        custom: ["tpl-dgx-try"] },
+      { name: "What I'd change now", head: "The right job, on clearer screens",
+        body: ["I was about a year and a half into design when we built Digix. The job it did was right, but the screens could be much clearer. I'd start by watching someone from an operations team put a report together, and I'd track how many reports still get asked for by email.", "Then I'd rework the screens. I've drawn that part, and it's what you see in the prototype above."],
+        custom: ["tpl-dgx-now"] },
+      { name: "What happened", head: "AMCs liked doing it themselves",
+        body: ["Digix went live around December 2021 or January 2022. Making a report went from around half a day to about 3 to 7 minutes. That's the whole task, from picking values and filters to getting the file. About 2 to 3 of those minutes were the report generating. These times are approximate.", "The feedback that reached us was that AMCs liked making reports themselves instead of asking for them. I don't have usage numbers, so I'm not claiming any."],
+        custom: ["tpl-dgx-credit"] }
+    ]
+  },
+  {
+    archived: true, /* hidden from the site; Digix took its place. Delete this line to bring it back. */
     id: "case-auth", n: "05", tint: "#2B4A4F", depth: "Short case study",
     real: "Real product screens. The client name and fields are sample data.",
     kicker: "Case study 05 · Knit · Embedded auth UI · 2026", crumb: "05 · Knit · Embedded auth UI",
@@ -2642,7 +2782,7 @@ const CASES = [
         reflect: { quote: "Trust has to come before access.", body: "Every choice here comes back to one moment: a stranger deciding whether to hand over access to their own systems. Moving scope ahead of that moment was the change that mattered most.", unsolved: ["Add a completion event clients can pass back to Knit, so drop-off inside their products becomes visible.", "Explain each field in plain language at the scope step, so people know why the app needs it.", "Make the wait while credentials are validated say what's happening and roughly how long it takes.", "Build a phone-sized version when clients' end users start connecting from mobile apps. Today they're almost all on the web, so it's desktop-first by design."] } }
     ]
   },
-];
+].filter(c => !c.archived);
 
 const esc = s => s;
 function renderCases() {
@@ -2965,7 +3105,7 @@ const CMDS = [
   { g: "02", l: "Open: An AI agent that builds connectors, and knows when to ask", k: "case", run: () => navTo("case-connector") },
   { g: "03", l: "Open: Data Syncs, from the system's view to the customer's question", k: "case", run: () => navTo("case-observability") },
   { g: "04", l: "Open: Logs, built for the moment something breaks", k: "case", run: () => navTo("case-logs") },
-  { g: "05", l: "Open: Embedded auth UI, designing for strangers", k: "case", run: () => navTo("case-auth") },
+  { g: "05", l: "Read: Digix, an automated builder for compliance reports", k: "case", run: () => navTo("case-digix") },
   { g: "↗", l: "Side project: The Control Room, agentic UX patterns", k: "link", run: () => window.open("https://the-control-room-two.vercel.app/", "_blank", "noopener") },
   { g: "↗", l: "Side project: Agent Dark Patterns", k: "link", run: () => window.open("https://agent-dark-patterns.vercel.app/", "_blank", "noopener") },
   { g: "@", l: "Copy email address", k: "contact", run: copyEmail },
@@ -3048,7 +3188,7 @@ var cta=document.querySelector('.hero .cta-row');
 var notes={craftTitle:'small ones, but you can try them ↓'};
 for(var id in notes){var h=document.getElementById(id);if(h&&h.parentElement)h.parentElement.prepend(el('div','nb-note nb-sec-note',notes[id]))}
 var w=document.getElementById('writingTitle')||document.querySelector('.writing-top h2');if(w)w.parentElement.style.position='relative';
-var tags=['the webhook was the wall','user in the loop, only when it counts','which record broke?','built for the bad moment','ask about data first'];
+var tags=['the webhook was the wall','user in the loop, only when it counts','which record broke?','built for the bad moment','no more emailing'];
 document.querySelectorAll('.scard-art').forEach(function(a,i){if(tags[i])a.appendChild(el('span','nb-note nb-tag',tags[i]))});})();</script>
 </body>
 </html>
