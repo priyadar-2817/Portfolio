@@ -668,7 +668,7 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .dgx-move{margin-top:48px}
 .dgx-move h3{font-size:clamp(20px,2vw,26px);line-height:1.2;margin:0 0 8px;font-weight:600}
 .dgx-move>p{max-width:64ch;margin:0 0 20px;color:color-mix(in srgb,var(--ink) 84%,var(--muted))}
-.dgx-learn{margin-top:40px}.dgx-learn p{margin-bottom:0}
+.dgx-learn{margin-top:40px}.dgx-learn p{margin-bottom:14px}.dgx-learn p:last-child{margin-bottom:0}
 .dgx-ai{border-top:1px solid var(--line);padding-top:28px}.dgx-ai p{margin-bottom:0}
 .dgx-early{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
 .dgx-early figcaption b{display:block;color:var(--ink);font-weight:600;font-size:16px}
@@ -1883,7 +1883,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
       <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout4"></div></div><figcaption><b>4 · Everything on one page</b>Calendars and saved presets are open too, so nothing is hidden behind a click.</figcaption></figure>
     </div>
     <p class="q-note">From my early Figma files. I redrew them in one style so the layout is the only thing that changes.</p>
-    <div class="dgx-move dgx-learn"><h3>Why we moved on</h3><p>Filling boxes turned out not to be very intuitive, and it wasn't a standard way to build a report. So we moved away from it.</p></div>
+    <div class="dgx-move dgx-learn"><h3>Why we moved on</h3><p>Filling boxes turned out not to be very intuitive. The boxes started empty, with no hint of what the finished report would look like. You had to pick from two long lists, work out how they'd combine, and you only saw the result after pressing Generate.</p><p>It also wasn't a standard way to build a report. So we moved to steps: pick the values, group the rows, add filters, then set the period. A preview of the rows sat beside the steps, so you could see the report take shape. That's the version in the next section.</p></div>
   </div>
 </template>
 <template id="tpl-dgx-v2">
