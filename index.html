@@ -664,7 +664,8 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .dgx-move{margin-top:56px}
 .dgx-move h3{font-size:clamp(20px,2vw,26px);line-height:1.2;margin:0 0 8px;font-weight:600}
 .dgx-move>p{max-width:64ch;margin:0 0 20px;color:color-mix(in srgb,var(--ink) 84%,var(--muted))}
-.dgx-early{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.dgx-early{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
+.dgx-early figcaption b{display:block;color:var(--ink);font-weight:600;font-size:16px}
 .dgx-early figure,.dgx-phones figure{margin:0}
 .dgx-early figcaption,.dgx-phones figcaption{font-size:14px;color:var(--muted);margin-top:12px}
 .dgx-early .sw{aspect-ratio:auto}
@@ -1342,7 +1343,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
           <div class="scard-art" style="--tint:#1B2B4B">
             <div class="layer l1" data-depth="-40" style="left:8%;top:12%;width:86%"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Home</span></div><div class="sw" data-screen="dgxV2Home"></div></div></div>
             <div class="layer l2 nb-extra" data-depth="-20"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Report builder</span></div><div class="sw" data-screen="dgxV2Builder"></div></div></div>
-            <span class="art-note">Recreated from memory, sample data</span>
+            <span class="art-note">Recreated in Figma, sample data</span>
           </div>
           <a class="cover" href="#case-digix" data-cursor="Read" aria-label="Open case study 05"></a>
         </div>
@@ -1868,17 +1869,19 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
 </template>
 <template id="tpl-dgx-early">
   <div class="vis">
-    <div class="vis-cap"><span>Early explorations, 2021</span><span>Ideas, not the final screens</span></div>
+    <div class="vis-cap"><span>Early report builder layouts</span><span>Redrawn in low fidelity</span></div>
     <div class="dgx-early">
-      <figure><div class="frame bare"><div class="sw" data-screen="dgxEarly1"></div></div><figcaption>Values along the top, dimensions down the side.</figcaption></figure>
-      <figure><div class="frame bare"><div class="sw" data-screen="dgxEarly2"></div></div><figcaption>Dimensions and values side by side, with a colour for every action.</figcaption></figure>
-      <figure><div class="frame bare"><div class="sw" data-screen="dgxEarly3"></div></div><figcaption>The same layout, pulled back to one blue.</figcaption></figure>
+      <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout1"></div></div><figcaption><b>1 · Values on top, dimensions at the side</b>Every option is on show, and you drag what you need into the boxes.</figcaption></figure>
+      <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout2"></div></div><figcaption><b>2 · One list with a switch</b>Values and dimensions share a list. What you've picked stays visible and can be removed.</figcaption></figure>
+      <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout3"></div></div><figcaption><b>3 · Two lists facing each other</b>Each list sits above its own box, with dates and conditions between them.</figcaption></figure>
+      <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout4"></div></div><figcaption><b>4 · Everything on one page</b>Calendars and saved presets are open too, so nothing is hidden behind a click.</figcaption></figure>
     </div>
+    <p class="q-note">From my early Figma files. I redrew them in one style so the layout is the only thing that changes.</p>
   </div>
 </template>
 <template id="tpl-dgx-v2">
   <div class="vis">
-    <div class="vis-cap"><span>The original web app</span><span>Recreated from memory</span></div>
+    <div class="vis-cap"><span>The original web app</span><span>Recreated in Figma</span></div>
     <div class="scrolly" style="--steps:4" data-scrolly>
       <div class="scrolly-in">
         <div class="steps">
@@ -2328,7 +2331,7 @@ const CONFIG = {
     logsV3Ask: "assets/logs-v3-ask.webp",
     logsV3Load: "assets/logs-v3-loading.webp",
     logsV3Answer: "assets/logs-v3-answer.webp",
-    /* Digix case study: V2 = the original, recreated from memory. The others = what I'd change now. */
+    /* Digix case study: V2 = the original, recreated. The others = what I'd change now. */
     dgxV2Home: "assets/dgx-v2-home.webp",
     dgxV2Builder: "assets/dgx-v2-builder.webp",
     dgxV2Schedule: "assets/dgx-v2-schedule.webp",
@@ -2340,9 +2343,10 @@ const CONFIG = {
     dgxIosHome: "assets/dgx-ios-home.webp",
     dgxIosMap: "assets/dgx-ios-map.webp",
     dgxIosGenerate: "assets/dgx-ios-generate.webp",
-    dgxEarly1: "assets/dgx-early-1.webp",
-    dgxEarly2: "assets/dgx-early-2.webp",
-    dgxEarly3: "assets/dgx-early-3.webp",
+    dgxLayout1: "assets/dgx-layout-1.webp",
+    dgxLayout2: "assets/dgx-layout-2.webp",
+    dgxLayout3: "assets/dgx-layout-3.webp",
+    dgxLayout4: "assets/dgx-layout-4.webp",
     /* Auth UI case study: real screens */
     auTrust: "assets/au-trust.webp",
     auCategory: "assets/au-category.webp",
@@ -2481,7 +2485,7 @@ curl https://api.getknit.dev/v1.0/hris/employees \\
     <div class="s-card"><table class="s-table"><tr><th>Employee</th><th>Manager</th><th>Self review</th><th>Manager review</th><th>Progress</th></tr>
       ${[["Ananya R.","Vikram S.","ok","Submitted","run","In progress",70],["Rohan M.","Vikram S.","ok","Submitted","ok","Submitted",100],["Meera K.","Priya N.","ok","Submitted","wait","Not started",35],["Arjun T.","Priya N.","wait","Due in 2 days","wait","Not started",10]].map(r => `<tr><td><span class="s-app"><span class="avatar" style="background:#C98BA0">${r[0][0]}</span>${r[0]}</span></td><td>${r[1]}</td><td>${st(r[2], r[3])}</td><td>${st(r[4], r[5])}</td><td><div style="width:120px;height:6px;border-radius:3px;background:#EEF0F4"><div style="width:${r[6]}%;height:100%;border-radius:3px;background:#D9577A"></div></div></td></tr>`).join("")}</table></div></div></div>`
 };
-const SCREEN_NAMES = { dgxV2Home:"Original Digix, recreated · Home", dgxV2Builder:"Original Digix, recreated · report builder", dgxV2Schedule:"Original Digix, recreated · schedule a report", dgxV2Audit:"Original Digix, recreated · audit", dgxHome:"Digix · Home", dgxStart:"Digix · start a report", dgxBuilder:"Digix · report builder with live preview", dgxChecks:"Digix · checks before filing", dgxIosHome:"Digix for iPhone · Home", dgxIosMap:"Digix for iPhone · assets by state", dgxIosGenerate:"Digix for iPhone · make a report", dgxEarly1:"Early Digix report builder, values along the top and dimensions down the side", dgxEarly2:"Early Digix report builder, dimensions and values side by side in several colours", dgxEarly3:"Early Digix report builder, same layout in one blue", heroDash:"Dashboard · insights", heroAccounts:"Integrated accounts", heroOrgs:"Organizations · health", heroAlerts:"Alert management", heroAlertLog:"Alerts · activity", heroAlertEdit:"Alert · threshold & recipients", heroValidation:"Data validation · AI rule", heroWelcome:"Workspace setup", heroApps:"App management", heroOauth:"App management · OAuth", obOldSc:"Old onboarding · categories", obOldSa1:"Old onboarding · sync required", obOldSync:"Old onboarding · sync setup steps", obNewApis:"New onboarding · select APIs", obNewTest:"New onboarding · setup and test", obNewTested:"New onboarding · first test call", obNewSync:"New onboarding · optional sync setup", obNewSummary:"New onboarding · summary", obNewEmbed:"New onboarding · embed", logsEx1:"Logs exploration 01 · table first", logsEx2:"Logs exploration 02 · filter and inspect", logsEx3:"Logs exploration 03 · organization groups", syncsExA:"Syncs exploration A · table-first", syncsExB:"Syncs exploration B · split view", syncsExC:"Syncs exploration C · record page", auTrust:"Auth UI · trust screen", auCategory:"Auth UI · categories", auApps:"Auth UI · apps", auCreds:"Auth UI · credentials", auScopeOff:"Auth UI · scope", auScope:"Auth UI · scope", auScopeFields:"Auth UI · field scope", auMapEmpty:"Auth UI · map fields", auMapDone:"Auth UI · fields mapped", auStatus:"Auth UI · app status", auSuccess:"Auth UI · connected", auFailed:"Auth UI · connection failed", auPersonalize:"Personalize settings", auPersonalizeCode:"Personalize settings · code", logsV1:"Logs v1", logsV2:"Logs v2 · table", logsV2Filter:"Logs v2 · filter", logsV2Error:"Logs v2 · error details", logsV3Ask:"Logs v3 · Ask AI", logsV3Load:"Logs v3 · agent panel", logsV3Answer:"Logs v3 · agent answer", dashboard:"Unified API · Dashboard", accounts:"Integrated accounts", syncs:"Data syncs", activity:"Unified activity", before3:"Before: three products", picker:"Onboarding · pick a path", connect:"White-label connect", detail:"Live object detail", index:"Live objects index", quickstart:"Quickstart", digix:"DIGIX · Scheduler", review:"SuperBeings · Review cycle", syncsOldList:"Syncs v1 · list", syncsOldJob:"Syncs v1 · job", syncsOldRun:"Syncs v1 · run", syncsNewList:"Syncs v2 · list", syncsNewJob:"Syncs v2 · job", syncsNewRun:"Syncs v2 · run", syncsNewRecord:"Syncs v2 · record", syncsExAll:"Explored · all runs table", syncsExPanel:"Explored · side panel", syncsCropList:"Syncs v1 · list detail", syncsCropJob:"Syncs v1 · job detail", syncsCropRun:"Syncs v1 · run detail", syncsBaOld:"Syncs v1 · records table", syncsBaNew:"Syncs v2 · records table", ccStart:"Custom connector · start", ccConfirm:"Custom connector · confirm the app", ccApis:"Custom connector · pick APIs", ccDocs:"Custom connector · docs source", ccFindings:"Custom connector · endpoints found", ccMapping:"Custom connector · field mapping", ccBuilt:"Custom connector · built", ccAuth:"Custom connector · test credentials", ccTesting:"Custom connector · testing", ccPublished:"Custom connector · published", ccAppsCustom:"App management · custom connector", ccAppsDraft:"App management · draft connector", ccInput:"Custom connector · agent needs input", ccDocsFail:"Custom connector · web search failed", ccUnmapped:"Custom connector · unmapped field", ccTestFail:"Custom connector · test failed" };
+const SCREEN_NAMES = { dgxV2Home:"Original Digix, recreated · Home", dgxV2Builder:"Original Digix, recreated · report builder", dgxV2Schedule:"Original Digix, recreated · schedule a report", dgxV2Audit:"Original Digix, recreated · audit", dgxHome:"Digix · Home", dgxStart:"Digix · start a report", dgxBuilder:"Digix · report builder with live preview", dgxChecks:"Digix · checks before filing", dgxIosHome:"Digix for iPhone · Home", dgxIosMap:"Digix for iPhone · assets by state", dgxIosGenerate:"Digix for iPhone · make a report", dgxLayout1:"Early report builder layout, values on top and dimensions at the side", dgxLayout2:"Early report builder layout, one list with a switch", dgxLayout3:"Early report builder layout, two lists facing each other", dgxLayout4:"Early report builder layout, everything on one page", heroDash:"Dashboard · insights", heroAccounts:"Integrated accounts", heroOrgs:"Organizations · health", heroAlerts:"Alert management", heroAlertLog:"Alerts · activity", heroAlertEdit:"Alert · threshold & recipients", heroValidation:"Data validation · AI rule", heroWelcome:"Workspace setup", heroApps:"App management", heroOauth:"App management · OAuth", obOldSc:"Old onboarding · categories", obOldSa1:"Old onboarding · sync required", obOldSync:"Old onboarding · sync setup steps", obNewApis:"New onboarding · select APIs", obNewTest:"New onboarding · setup and test", obNewTested:"New onboarding · first test call", obNewSync:"New onboarding · optional sync setup", obNewSummary:"New onboarding · summary", obNewEmbed:"New onboarding · embed", logsEx1:"Logs exploration 01 · table first", logsEx2:"Logs exploration 02 · filter and inspect", logsEx3:"Logs exploration 03 · organization groups", syncsExA:"Syncs exploration A · table-first", syncsExB:"Syncs exploration B · split view", syncsExC:"Syncs exploration C · record page", auTrust:"Auth UI · trust screen", auCategory:"Auth UI · categories", auApps:"Auth UI · apps", auCreds:"Auth UI · credentials", auScopeOff:"Auth UI · scope", auScope:"Auth UI · scope", auScopeFields:"Auth UI · field scope", auMapEmpty:"Auth UI · map fields", auMapDone:"Auth UI · fields mapped", auStatus:"Auth UI · app status", auSuccess:"Auth UI · connected", auFailed:"Auth UI · connection failed", auPersonalize:"Personalize settings", auPersonalizeCode:"Personalize settings · code", logsV1:"Logs v1", logsV2:"Logs v2 · table", logsV2Filter:"Logs v2 · filter", logsV2Error:"Logs v2 · error details", logsV3Ask:"Logs v3 · Ask AI", logsV3Load:"Logs v3 · agent panel", logsV3Answer:"Logs v3 · agent answer", dashboard:"Unified API · Dashboard", accounts:"Integrated accounts", syncs:"Data syncs", activity:"Unified activity", before3:"Before: three products", picker:"Onboarding · pick a path", connect:"White-label connect", detail:"Live object detail", index:"Live objects index", quickstart:"Quickstart", digix:"DIGIX · Scheduler", review:"SuperBeings · Review cycle", syncsOldList:"Syncs v1 · list", syncsOldJob:"Syncs v1 · job", syncsOldRun:"Syncs v1 · run", syncsNewList:"Syncs v2 · list", syncsNewJob:"Syncs v2 · job", syncsNewRun:"Syncs v2 · run", syncsNewRecord:"Syncs v2 · record", syncsExAll:"Explored · all runs table", syncsExPanel:"Explored · side panel", syncsCropList:"Syncs v1 · list detail", syncsCropJob:"Syncs v1 · job detail", syncsCropRun:"Syncs v1 · run detail", syncsBaOld:"Syncs v1 · records table", syncsBaNew:"Syncs v2 · records table", ccStart:"Custom connector · start", ccConfirm:"Custom connector · confirm the app", ccApis:"Custom connector · pick APIs", ccDocs:"Custom connector · docs source", ccFindings:"Custom connector · endpoints found", ccMapping:"Custom connector · field mapping", ccBuilt:"Custom connector · built", ccAuth:"Custom connector · test credentials", ccTesting:"Custom connector · testing", ccPublished:"Custom connector · published", ccAppsCustom:"App management · custom connector", ccAppsDraft:"App management · draft connector", ccInput:"Custom connector · agent needs input", ccDocsFail:"Custom connector · web search failed", ccUnmapped:"Custom connector · unmapped field", ccTestFail:"Custom connector · test failed" };
 
 const scaleQueue = new Set();
 const ro = new ResizeObserver(entries => entries.forEach(e => fit(e.target)));
@@ -2687,7 +2691,7 @@ const CASES = [
   },
   {
     id: "case-digix", n: "05", tint: "#1B2B4B", depth: "Full case study",
-    real: "Digix as I remember it, recreated in Figma. This isn't a screenshot of the live product, and all figures are illustrative.",
+    real: "The original web app, recreated in Figma. All figures are illustrative.",
     kicker: "Case study 05 · KFin Technologies · Digix · 2021", crumb: "05 · KFin Technologies · Digix",
     title: "Reports without the <em>email</em>",
     lede: "Digix let fund houses make their own regulatory and business reports, which they used to request from KFin Technologies by email.",
@@ -2706,7 +2710,7 @@ const CASES = [
         body: ["A report was never one simple chart. One person wanted total assets by city. Another wanted SIP-style transfers between schemes (STP) by state, or regular withdrawals (SWP) by asset class. The combinations kept growing.", "The output had no such freedom. A regulatory report has to match the structure SEBI sets, or it fails compliance. So the report builder had to let people combine almost anything, then produce a file in one exact shape.", "No front end existed before this, so there was nothing to copy or fix. We explored widely and reworked ideas as we went."],
         custom: ["tpl-dgx-early"] },
       { name: "What shipped", head: "Filters, schedules and a map",
-        body: ["People could pick their own filters, save them, schedule reports to arrive by email, and see assets by state and city. KFin still describes these on its <a href=\"https://www.kfintech.com/my/digix\" target=\"_blank\" rel=\"noopener\">Digix page</a>.", "Digix is only open to fund houses and KFin staff, and I left in 2022, so I can't show the live screens. The ones below are the web app as I remember it, recreated in Figma. Details may differ from what went live, and all figures are illustrative."],
+        body: ["People could pick their own filters, save them, schedule reports to arrive by email, and see assets by state and city. KFin still describes these on its <a href=\"https://www.kfintech.com/my/digix\" target=\"_blank\" rel=\"noopener\">Digix page</a>.", "Digix is only open to fund houses and KFin staff, and I left in 2022, so I can't show the live screens. The details below are from what shipped. I recreated the screens in Figma, and all figures are illustrative."],
         custom: ["tpl-dgx-v2"] },
       { name: "What I'd change now", head: "The right job, on clearer screens",
         body: ["I was about a year and a half into design when we built Digix, and still working out what good looked like. Since then I've designed and studied many more dashboards. Looking back, the job Digix did was right, but the screens could be much clearer.", "I'd start with the people who sent those emails. Back then we learned the process from the chief data officer, and fund houses saw the designs once they were finished. This time I'd watch someone put a report together before drawing anything.", "I'd also pick one number to track before launch, such as how many reports still get asked for by email.", "Then I'd rework the screens. I've drawn that part, and it's closer to where I wanted to take Digix before I left."],
@@ -2715,7 +2719,7 @@ const CASES = [
       { name: "What happened", head: "Fund houses liked doing it themselves",
         body: ["Digix went live around December 2021 or January 2022. The feedback that reached us was that fund houses liked making reports themselves instead of asking for them. I don't have usage numbers, so I'm not claiming any."] },
       { name: "AI workflow", head: "How I used AI",
-        body: ["The original was designed by hand. I can't log in to Digix any more, so I worked with Claude in Figma to recreate the web app from my early screens, the Digix style guide and what I remember.", "The screens I'd build now were made with Claude too, with App Store screenshots as the reference for the iPhone app. It built the screens and I directed them.", "I turned down an early version because it ignored the style guide. Later I asked where a user would actually click to report a bug, because the design didn't say. That added a clear way in from the error message and the sidebar. I also had date ranges replaced with quarters."] }
+        body: ["The original was designed by hand. I can't log in to Digix any more, so I worked with Claude in Figma to recreate the web app and redraw the early layouts, using my early files and the Digix style guide.", "The screens I'd build now were made with Claude too, with App Store screenshots as the reference for the iPhone app. It built the screens and I directed them.", "I turned down an early version because it ignored the style guide. Later I asked where a user would actually click to report a bug, because the design didn't say. That added a clear way in from the error message and the sidebar. I also had date ranges replaced with quarters."] }
     ]
   },
   {
