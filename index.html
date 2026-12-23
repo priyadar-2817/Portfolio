@@ -662,8 +662,10 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 /* Digix case study */
 .case-hero h1 em.nowrap{white-space:nowrap}
 .case[data-route="case-digix"] .case-hero h1{max-width:none}
-.dgx-note{padding:16px 20px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--surface);font-weight:500;max-width:70ch}
-.dgx-move{margin-top:56px}
+.dgx-note{padding:16px 20px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--surface);font-weight:500;max-width:480px}
+.dgx-h{font-size:clamp(28px,3vw,40px);line-height:1.1;letter-spacing:-.02em;font-weight:700;margin:72px 0 20px;padding-top:32px;border-top:1px solid var(--line)}
+.dgx-note{text-wrap:balance}
+.dgx-move{margin-top:48px}
 .dgx-move h3{font-size:clamp(20px,2vw,26px);line-height:1.2;margin:0 0 8px;font-weight:600}
 .dgx-move>p{max-width:64ch;margin:0 0 20px;color:color-mix(in srgb,var(--ink) 84%,var(--muted))}
 .dgx-early{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
@@ -1901,6 +1903,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
 </template>
 <template id="tpl-dgx-now">
   <div class="vis">
+    <h3 class="dgx-h">The redesigns</h3>
     <p class="dgx-note">These screens are my own exploration. They haven't shipped, and the figures in them are illustrative.</p>
     <div class="dgx-move"><h3>I'd start Home with one number</h3><p>The original put total assets under three alerts and three smaller numbers. I'd lead with them, next to a short list of what needs doing today.</p><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Home</span></div><div class="sw" data-screen="dgxHome"></div></div></div>
     <div class="dgx-move"><h3>I'd keep every choice in view</h3><p>The original opened one step at a time. I'd keep them all open beside the preview, so a wrong grouping is easier to spot.</p><div class="dgx-pair"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Report builder</span></div><div class="sw" data-screen="dgxBuilder"></div></div></div></div>
