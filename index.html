@@ -663,7 +663,7 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .case-hero h1 em.nowrap{white-space:nowrap}
 .case[data-route="case-digix"] .case-hero h1{max-width:none}
 .dgx-note{padding:16px 20px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--surface);font-weight:500;max-width:480px}
-.dgx-h{font-size:clamp(28px,3vw,40px);line-height:1.1;letter-spacing:-.02em;font-weight:700;margin:72px 0 20px;padding-top:32px;border-top:1px solid var(--line)}
+.dgx-h{font-size:clamp(28px,3vw,40px);line-height:1.1;letter-spacing:-.02em;font-weight:700;margin:16px 0 20px;padding-top:32px;border-top:1px solid var(--line)}
 .dgx-note{text-wrap:balance}
 .dgx-move{margin-top:48px}
 .dgx-move h3{font-size:clamp(20px,2vw,26px);line-height:1.2;margin:0 0 8px;font-weight:600}
@@ -1919,7 +1919,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
 </template>
 <template id="tpl-dgx-try">
   <div class="vis">
-    <div class="vis-cap"><span>Try the prototype</span><span>Opens in Figma</span></div>
+    <div class="vis-cap"><span>Clickable prototypes</span><span>Opens in Figma</span></div>
     <div class="dgx-try">
       <div><div><b>Web</b><p>Try this: start a new report, run it, then schedule it.</p></div><a class="btn primary" href="https://www.figma.com/proto/mcp7BNRD3lXPZF7AjG8rVf/Digix-case-study?page-id=59-1028&amp;node-id=60-1141&amp;starting-point-node-id=60-1141&amp;scaling=scale-down" target="_blank" rel="noopener">Open the web prototype <span class="arr">→</span></a></div>
       <div><div><b>Phone (designed for iPhone)</b><p>Try this: tap Generate, then make the MCR SEBI report.</p></div><a class="btn primary" href="https://www.figma.com/proto/mcp7BNRD3lXPZF7AjG8rVf/Digix-case-study?page-id=79-1028&amp;node-id=80-1201&amp;starting-point-node-id=80-1201&amp;scaling=scale-down" target="_blank" rel="noopener">Open the phone prototype <span class="arr">→</span></a></div>
@@ -2721,9 +2721,12 @@ const CASES = [
       { name: "What shipped", head: "Filters, schedules and a map",
         body: ["People could pick their own filters, save them, schedule reports to arrive by email, and see assets by state and city. KFintech still describes these on its <a href=\"https://www.kfintech.com/my/digix\" target=\"_blank\" rel=\"noopener\">Digix page</a>.", "Digix is only open to AMCs and KFintech staff, and I left in 2022, so I can't show the live screens. The details below are from what shipped. I recreated the screens in Figma, and the figures in them are illustrative."],
         custom: ["tpl-dgx-v2"] },
+      { name: "Prototype", head: "Try the redesign",
+        body: ["This is how I'd build Digix now, not the version that shipped. What I changed, and why, comes right after."],
+        custom: ["tpl-dgx-try"] },
       { name: "What I'd change now", head: "The right job, on clearer screens",
-        body: ["I was about a year and a half into design when we built Digix. The job it did was right, but the screens could be much clearer. I'd start by watching someone from an operations team put a report together, and I'd track how many reports still get asked for by email.", "Then I'd rework the screens. I've drawn that part, and you can click through it here."],
-        custom: ["tpl-dgx-try", "tpl-dgx-now"] },
+        body: ["I was about a year and a half into design when we built Digix. The job it did was right, but the screens could be much clearer. I'd start by watching someone from an operations team put a report together, and I'd track how many reports still get asked for by email.", "Then I'd rework the screens. I've drawn that part, and it's what you see in the prototype above."],
+        custom: ["tpl-dgx-now"] },
       { name: "What happened", head: "AMCs liked doing it themselves",
         body: ["Digix went live around December 2021 or January 2022. Generating a report went from around half a day to about 3 to 7 minutes. Those times are approximate.", "The feedback that reached us was that AMCs liked making reports themselves instead of asking for them. I don't have usage numbers, so I'm not claiming any."] }
     ]
