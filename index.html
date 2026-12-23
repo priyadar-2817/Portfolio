@@ -668,6 +668,7 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .dgx-move{margin-top:48px}
 .dgx-move h3{font-size:clamp(20px,2vw,26px);line-height:1.2;margin:0 0 8px;font-weight:600}
 .dgx-move>p{max-width:64ch;margin:0 0 20px;color:color-mix(in srgb,var(--ink) 84%,var(--muted))}
+.dgx-learn{margin-top:40px}.dgx-learn p{margin-bottom:0}
 .dgx-ai{border-top:1px solid var(--line);padding-top:28px}.dgx-ai p{margin-bottom:0}
 .dgx-early{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
 .dgx-early figcaption b{display:block;color:var(--ink);font-weight:600;font-size:16px}
@@ -1882,6 +1883,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
       <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout4"></div></div><figcaption><b>4 · Everything on one page</b>Calendars and saved presets are open too, so nothing is hidden behind a click.</figcaption></figure>
     </div>
     <p class="q-note">From my early Figma files. I redrew them in one style so the layout is the only thing that changes.</p>
+    <div class="dgx-move dgx-learn"><h3>Why we moved on</h3><p>Filling boxes turned out not to be very intuitive, and it wasn't a standard way to build a report. So we moved away from it.</p></div>
   </div>
 </template>
 <template id="tpl-dgx-v2">
@@ -2714,7 +2716,7 @@ const CASES = [
       { name: "Research", head: "Three months from research to final designs",
         body: ["We started with how a request moved through KFintech, from the first email to the finished file. The chief data officer walked us through it and approved the final designs. The core team also showed the finished designs to people at the AMCs, to check they solved the problem.", "It took 3 months to get from research to final designs. Then came a prototype in code, which every team involved had to check."] },
       { name: "The hard part", head: "Combine anything, get one exact format",
-        body: ["Every report crossed two lists. Dimensions were things like city, state, asset class and investor type. Report values were things like total assets (AUM), inflows, transfers between schemes (STP) and regular withdrawals (SWP). People could pick one or several from each list, so a report could be anything by anything: AUM by city, or STP and SWP amounts by state and asset class.", "The output had no such freedom. A regulatory report has to match the structure SEBI sets, or it fails compliance. So the report builder had to let people combine almost anything, then produce a file in one exact format.", "No front end existed before this, so there was nothing to copy or fix. We explored widely and reworked ideas as we went."],
+        body: ["Every report crossed two lists. Dimensions were things like city, state, asset class and investor type. Report values were things like total assets (AUM), inflows, transfers between schemes (STP) and regular withdrawals (SWP). People could pick one or several from each list, so a report could be anything by anything: AUM by city, or STP and SWP amounts by state and asset class.", "The output had no such freedom. A regulatory report has to match the structure SEBI sets, or it fails compliance. So the report builder had to let people combine almost anything, then produce a file in one exact format.", "No front end existed before this, so we started from ideas we'd discussed on a whiteboard. You'd drop report values into one box and dimensions into another, set the conditions and the dates, and generate the report. The four early layouts below all follow that idea."],
         custom: ["tpl-dgx-early"] },
       { name: "What shipped", head: "Filters, schedules and a map",
         body: ["People could pick their own filters, save them, schedule reports to arrive by email, and see assets by state and city. KFintech still describes these on its <a href=\"https://www.kfintech.com/my/digix\" target=\"_blank\" rel=\"noopener\">Digix page</a>.", "Digix is only open to AMCs and KFintech staff, and I left in 2022, so I can't show the live screens. The details below are from what shipped. I recreated the screens in Figma, and the figures in them are illustrative."],
