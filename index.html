@@ -1333,10 +1333,10 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
         <div class="scard-in">
           <div class="scard-copy">
             <div class="scard-top"><span class="idx">05 / 05</span><span class="badge">Web and iPhone</span></div>
-            <span class="co">KFIN TECHNOLOGIES · DIGIX</span>
-            <h3>Reports without the email</h3>
-            <p>Fund houses used to email KFin and wait for every report. Digix let them make their own. The case study covers what we built in 2021, and what I'd change now.</p>
-            <div class="outcomes"><span><b>20–30 min</b> to run some reports before Digix</span><span><b>Self-serve</b> reports for fund houses</span></div>
+            <span class="co">KFINTECH · DIGIX</span>
+            <h3>An automated builder for compliance reports</h3>
+            <p>Operations teams at asset management companies used to email KFintech and wait for every report. Digix let them build their own.</p>
+            <div class="outcomes"><span><b>~3–7 min</b> per report, from about half a day</span><span><b>Self-serve</b> for AMCs</span></div>
             <div class="tags"><span>Fintech</span><span>Reporting</span><span>Compliance</span></div>
             <span class="viewcase">Open case study <i>→</i></span>
           </div>
@@ -1888,7 +1888,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
           <div class="step on"><span class="n">HOME</span><b>What needs you today</b><span>Filings that are due, audit queries and finished reports sit at the top. Total assets are split by asset class underneath.</span></div>
           <div class="step"><span class="n">BUILD</span><b>Make your own report</b><span>Pick the values, group the rows, add filters and a period. A preview of the rows sits beside them.</span></div>
           <div class="step"><span class="n">SCHEDULE</span><b>Let it arrive by email</b><span>Choose how often it runs and who gets it, and nobody has to ask for it again.</span></div>
-          <div class="step"><span class="n">AUDIT</span><b>See what's holding things up</b><span>Each report shows how far it has got, and whether KFin or the fund house has the next step.</span></div>
+          <div class="step"><span class="n">AUDIT</span><b>See what's holding things up</b><span>Each report shows how far it has got, and whether KFintech or the AMC has the next step.</span></div>
         </div>
         <div class="sc-stage"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · recreated</span></div>
           <div class="sc-screens" style="aspect-ratio:1366/768"><div class="sw on" data-screen="dgxV2Home"></div><div class="sw" data-screen="dgxV2Builder"></div><div class="sw" data-screen="dgxV2Schedule"></div><div class="sw" data-screen="dgxV2Audit"></div></div>
@@ -1899,7 +1899,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
 </template>
 <template id="tpl-dgx-now">
   <div class="vis">
-    <p class="dgx-note">These screens are my own exploration. They haven't shipped, and all figures are illustrative.</p>
+    <p class="dgx-note">These screens are my own exploration. They haven't shipped, and the figures in them are illustrative.</p>
     <div class="dgx-move"><h3>I'd start Home with one number</h3><p>The original opened with three alerts and three smaller numbers, so total assets came last. I'd put them first, at the largest size on the page, next to a short list of what needs doing today.</p><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Home</span></div><div class="sw" data-screen="dgxHome"></div></div></div>
     <div class="dgx-move"><h3>I'd keep every choice in view</h3><p>The original split a report into steps that opened one at a time. I'd keep them all open beside the preview, and show each repeated name once, so a wrong grouping is easier to spot. Each template would also show a small picture of the report it makes.</p><div class="dgx-pair"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Start a report</span></div><div class="sw" data-screen="dgxStart"></div></div><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Report builder</span></div><div class="sw" data-screen="dgxBuilder"></div></div></div></div>
     <div class="dgx-move"><h3>I'd put the error ahead of the checklist</h3><p>A return goes through 12 checks. Instead of listing them all together, I'd pull out the one that must be fixed and show both figures and the gap, with the fix beside them. Submit stays locked until the error is gone.</p><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Checks before filing</span></div><div class="sw" data-screen="dgxChecks"></div></div></div>
@@ -2691,33 +2691,33 @@ const CASES = [
   },
   {
     id: "case-digix", n: "05", tint: "#1B2B4B", depth: "Full case study",
-    real: "The original web app, recreated in Figma. All figures are illustrative.",
-    kicker: "Case study 05 · KFin Technologies · Digix · 2021", crumb: "05 · KFin Technologies · Digix",
-    title: "Reports without the <em>email</em>",
-    lede: "Digix let fund houses make their own regulatory and business reports, which they used to request from KFin Technologies by email.",
+    real: "The original web app, recreated in Figma. The figures in the screens are illustrative.",
+    kicker: "Case study 05 · KFintech · Digix · 2021", crumb: "05 · KFintech · Digix",
+    title: "An automated builder for <em>compliance reports</em>",
+    lede: "Digix let asset management companies (AMCs) build their own regulatory and business reports, which they used to request from KFintech by email.",
     cover: { main: "dgxV2Home", url: "Digix · recreated" },
-    tldr: { role: "Dedicated designer, web app. Co-designed the iPhone app.", team: "3-person UX team, KFin's first in-house", timeline: "3 to 4 months of research and design. Live around the end of 2021", industry: "Fintech · Mutual funds", problem: "When a fund house needed a report, someone emailed KFin and waited.", result: "Fund houses could make reports themselves instead of asking for them" },
+    tldr: { role: "Dedicated designer, web app. Co-designed the iPhone app.", team: "3-person UX team, KFintech's first in-house", timeline: "3 months from research to final designs. Live around the end of 2021", industry: "Fintech · Mutual funds", problem: "When an AMC needed a report, someone from its operations team emailed KFintech and waited.", result: "A report took about 3 to 7 minutes to generate, down from around half a day" },
     chapters: [
       { name: "Summary", head: "From an email to a screen",
-        body: ["KFin Technologies keeps the investor records for many of India's mutual fund companies. When one of them needed a report, someone emailed KFin and waited. Digix replaced the email with a screen where they could make the report themselves.", "I was one of three people on KFin's first in-house UX team. Digix went live around the end of 2021. This page covers what we built then, and what I would change now."] },
+        body: ["KFin Technologies (KFintech) keeps the investor records for many of India's mutual funds. When an asset management company (AMC) needed a report, someone from its operations team emailed KFintech and waited. Digix replaced the email with a report builder they could use themselves.", "I was one of three people on KFintech's first in-house UX team. Digix went live around the end of 2021. This page covers what we built then, and what I would change now."] },
       { name: "The problem", head: "The clock started when somebody read the email",
-        body: ["KFin's team ran each report on legacy systems. Some took 20 to 30 minutes, and that clock only started once somebody had read the email. If a filing deadline was close, the wait mattered.", "In January 2022, KFin served <a href=\"https://www.freepressjournal.in/amp/business/kfin-technologies-files-drhp-for-rs-2400-cr-ipo\" target=\"_blank\" rel=\"noopener\">25 of India's 42 fund houses</a>.", "A new chief data officer was building a data lake and moving KFin to the cloud. The data was about to become easy to reach. What was missing was a way for people outside the data team to use it."] },
+        body: ["KFintech ran each report on legacy systems. Some took 20 to 30 minutes to run, and nothing started until somebody had read the email. From request to finished file, a report could take around half a day. If a filing deadline was close, the wait mattered.", "In January 2022, KFintech served <a href=\"https://www.freepressjournal.in/amp/business/kfin-technologies-files-drhp-for-rs-2400-cr-ipo\" target=\"_blank\" rel=\"noopener\">25 of India's 42 AMCs</a>.", "A new R&D team was building a data lake and moving KFintech to the cloud. The data was about to become easy to reach. What was missing was a way for people outside the data team to use it."] },
       { name: "My role", head: "The dedicated designer in a team of three",
-        body: ["KFin used to buy its design work from an agency. We were the first team it hired in-house, and there were three of us. I was the dedicated designer: sketches, explorations, high-fidelity screens, and getting them approved. One teammate also wrote much of the front end. The other worked on design with me.", "We didn't split the product into modules. On the web app I worked most on home, reports and audit, and did the final polish on those. I also co-designed the iPhone app, which shipped.", "We had two fixed limits: the design system, and the report formats SEBI prescribes."] },
-      { name: "Research", head: "How we learned what people needed",
-        body: ["The chief data officer briefed us on how requests moved through KFin. He owned the project and approved the final designs. The core team also showed the finished designs to people at the fund houses, to check they solved the problem.", "Research and design took about 3 to 4 months. Then came a prototype in code, which every team involved had to check."] },
+        body: ["I was the dedicated designer on KFintech's first in-house UX team, from sketches to approved high-fidelity screens. Of my two teammates, one worked on design with me and the other also wrote much of the front end.", "On the web app I worked most on home, reports and audit. I also co-designed the iPhone app, which shipped. We had two fixed limits: the design system, and the report formats SEBI prescribes."] },
+      { name: "Research", head: "Three months from research to final designs",
+        body: ["We started with how a request moved through KFintech, from the first email to the finished file. The chief data officer walked us through it and approved the final designs. The core team also showed the finished designs to people at the AMCs, to check they solved the problem.", "It took 3 months to get from research to final designs. Then came a prototype in code, which every team involved had to check."] },
       { name: "The hard part", head: "Loose going in, strict coming out",
         body: ["A report was never one simple chart. One person wanted total assets by city. Another wanted SIP-style transfers between schemes (STP) by state, or regular withdrawals (SWP) by asset class. The combinations kept growing.", "The output had no such freedom. A regulatory report has to match the structure SEBI sets, or it fails compliance. So the report builder had to let people combine almost anything, then produce a file in one exact shape.", "No front end existed before this, so there was nothing to copy or fix. We explored widely and reworked ideas as we went."],
         custom: ["tpl-dgx-early"] },
       { name: "What shipped", head: "Filters, schedules and a map",
-        body: ["People could pick their own filters, save them, schedule reports to arrive by email, and see assets by state and city. KFin still describes these on its <a href=\"https://www.kfintech.com/my/digix\" target=\"_blank\" rel=\"noopener\">Digix page</a>.", "Digix is only open to fund houses and KFin staff, and I left in 2022, so I can't show the live screens. The details below are from what shipped. I recreated the screens in Figma, and all figures are illustrative."],
+        body: ["People could pick their own filters, save them, schedule reports to arrive by email, and see assets by state and city. KFintech still describes these on its <a href=\"https://www.kfintech.com/my/digix\" target=\"_blank\" rel=\"noopener\">Digix page</a>.", "Digix is only open to AMCs and KFintech staff, and I left in 2022, so I can't show the live screens. The details below are from what shipped. I recreated the screens in Figma, and the figures in them are illustrative."],
         custom: ["tpl-dgx-v2"] },
       { name: "What I'd change now", head: "The right job, on clearer screens",
-        body: ["I was about a year and a half into design when we built Digix, and still working out what good looked like. Since then I've designed and studied many more dashboards. Looking back, the job Digix did was right, but the screens could be much clearer.", "I'd start with the people who sent those emails. Back then we learned the process from the chief data officer, and fund houses saw the designs once they were finished. This time I'd watch someone put a report together before drawing anything.", "I'd also pick one number to track before launch, such as how many reports still get asked for by email.", "Then I'd rework the screens. I've drawn that part, and it's closer to where I wanted to take Digix before I left."],
+        body: ["I was about a year and a half into design when we built Digix, and still working out what good looked like. Since then I've designed and studied many more dashboards. Looking back, the job Digix did was right, but the screens could be much clearer.", "I'd start with the people who sent those emails. Back then we learned the process from the chief data officer, and AMCs saw the designs once they were finished. This time I'd watch someone put a report together before drawing anything.", "I'd also pick one number to track before launch, such as how many reports still get asked for by email.", "Then I'd rework the screens. I've drawn that part, and it's closer to where I wanted to take Digix before I left."],
         custom: ["tpl-dgx-now"] },
       { name: "Prototype", head: "Try the prototype", custom: ["tpl-dgx-try"] },
-      { name: "What happened", head: "Fund houses liked doing it themselves",
-        body: ["Digix went live around December 2021 or January 2022. The feedback that reached us was that fund houses liked making reports themselves instead of asking for them. I don't have usage numbers, so I'm not claiming any."] },
+      { name: "What happened", head: "AMCs liked doing it themselves",
+        body: ["Digix went live around December 2021 or January 2022. Generating a report went from around half a day to about 3 to 7 minutes. Those times are approximate.", "The feedback that reached us was that AMCs liked making reports themselves instead of asking for them. I don't have usage numbers, so I'm not claiming any."] },
       { name: "AI workflow", head: "How I used AI",
         body: ["The original was designed by hand. I can't log in to Digix any more, so I worked with Claude in Figma to recreate the web app and redraw the early layouts, using my early files and the Digix style guide.", "The screens I'd build now were made with Claude too, with App Store screenshots as the reference for the iPhone app. It built the screens and I directed them.", "I turned down an early version because it ignored the style guide. Later I asked where a user would actually click to report a bug, because the design didn't say. That added a clear way in from the error message and the sidebar. I also had date ranges replaced with quarters."] }
     ]
@@ -3083,7 +3083,7 @@ const CMDS = [
   { g: "02", l: "Open: An AI agent that builds connectors, and knows when to ask", k: "case", run: () => navTo("case-connector") },
   { g: "03", l: "Open: Data Syncs, from the system's view to the customer's question", k: "case", run: () => navTo("case-observability") },
   { g: "04", l: "Open: Logs, built for the moment something breaks", k: "case", run: () => navTo("case-logs") },
-  { g: "05", l: "Read: Digix, reports without the email", k: "case", run: () => navTo("case-digix") },
+  { g: "05", l: "Read: Digix, an automated builder for compliance reports", k: "case", run: () => navTo("case-digix") },
   { g: "↗", l: "Side project: The Control Room, agentic UX patterns", k: "link", run: () => window.open("https://the-control-room-two.vercel.app/", "_blank", "noopener") },
   { g: "↗", l: "Side project: Agent Dark Patterns", k: "link", run: () => window.open("https://agent-dark-patterns.vercel.app/", "_blank", "noopener") },
   { g: "@", l: "Copy email address", k: "contact", run: copyEmail },
