@@ -1871,7 +1871,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
 </template>
 <template id="tpl-dgx-early">
   <div class="vis">
-    <div class="vis-cap"><span>Early report builder layouts</span><span>Redrawn in low fidelity</span></div>
+    <div class="vis-cap"><span>Early report builder layouts</span><span>Low fidelity</span></div>
     <div class="dgx-early">
       <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout1"></div></div><figcaption><b>1 · Values on top, dimensions at the side</b>Every option is on show, and you drag what you need into the boxes.</figcaption></figure>
       <figure><div class="frame bare"><div class="sw" data-screen="dgxLayout2"></div></div><figcaption><b>2 · One list with a switch</b>Values and dimensions share a list. What you've picked stays visible and can be removed.</figcaption></figure>
@@ -2708,8 +2708,8 @@ const CASES = [
         body: ["I was the dedicated designer on KFintech's first in-house UX team, from sketches to approved high-fidelity screens. Of my two teammates, one worked on design with me and the other also wrote much of the front end.", "On the web app I worked most on home, reports and audit. I also co-designed the iPhone app, which shipped. We had two fixed limits: the design system, and the report formats SEBI prescribes."] },
       { name: "Research", head: "Three months from research to final designs",
         body: ["We started with how a request moved through KFintech, from the first email to the finished file. The chief data officer walked us through it and approved the final designs. The core team also showed the finished designs to people at the AMCs, to check they solved the problem.", "It took 3 months to get from research to final designs. Then came a prototype in code, which every team involved had to check."] },
-      { name: "The hard part", head: "Loose going in, strict coming out",
-        body: ["A report was never one simple chart. One person wanted total assets by city. Another wanted SIP-style transfers between schemes (STP) by state, or regular withdrawals (SWP) by asset class. The combinations kept growing.", "The output had no such freedom. A regulatory report has to match the structure SEBI sets, or it fails compliance. So the report builder had to let people combine almost anything, then produce a file in one exact shape.", "No front end existed before this, so there was nothing to copy or fix. We explored widely and reworked ideas as we went."],
+      { name: "The hard part", head: "Anything by anything in, one exact format out",
+        body: ["Every report crossed two lists. Dimensions were things like city, state, asset class and investor type. Report values were things like total assets (AUM), inflows, transfers between schemes (STP) and regular withdrawals (SWP). People could pick one or several from each list, so a report could be anything by anything: AUM by city, or STP and SWP amounts by state and asset class.", "The output had no such freedom. A regulatory report has to match the structure SEBI sets, or it fails compliance. So the report builder had to let people combine almost anything, then produce a file in one exact format.", "No front end existed before this, so there was nothing to copy or fix. We explored widely and reworked ideas as we went."],
         custom: ["tpl-dgx-early"] },
       { name: "What shipped", head: "Filters, schedules and a map",
         body: ["People could pick their own filters, save them, schedule reports to arrive by email, and see assets by state and city. KFintech still describes these on its <a href=\"https://www.kfintech.com/my/digix\" target=\"_blank\" rel=\"noopener\">Digix page</a>.", "Digix is only open to AMCs and KFintech staff, and I left in 2022, so I can't show the live screens. The details below are from what shipped. I recreated the screens in Figma, and the figures in them are illustrative."],
