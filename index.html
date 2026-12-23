@@ -669,7 +669,6 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .dgx-move h3{font-size:clamp(20px,2vw,26px);line-height:1.2;margin:0 0 8px;font-weight:600}
 .dgx-move>p{max-width:64ch;margin:0 0 20px;color:color-mix(in srgb,var(--ink) 84%,var(--muted))}
 .dgx-learn{margin-top:40px}.dgx-learn p{margin-bottom:14px}.dgx-learn p:last-child{margin-bottom:0}
-.dgx-ai{border-top:1px solid var(--line);padding-top:28px}.dgx-ai p{margin-bottom:0}
 .dgx-early{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
 .dgx-early figcaption b{display:block;color:var(--ink);font-weight:600;font-size:16px}
 .dgx-early figure,.dgx-phones figure{margin:0}
@@ -1920,8 +1919,10 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
     <div class="dgx-move"><h3>I'd put the error ahead of the checklist</h3><p>Instead of listing all 12 checks together, I'd pull out the one that must be fixed and show both figures, the gap and the fix.</p><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>Digix · Checks before filing</span></div><div class="sw" data-screen="dgxChecks"></div></div></div>
     <div class="dgx-move"><h3>Phone screens (designed for iPhone)</h3><p>Generate opens with the next due filing already filled in. The map shades each state by its share of assets, where the old one used overlapping pins.</p>
       <div class="dgx-phones"><figure><div class="sw" data-screen="dgxIosHome"></div><figcaption>Home</figcaption></figure><figure><div class="sw" data-screen="dgxIosMap"></div><figcaption>Assets by state</figcaption></figure><figure><div class="sw" data-screen="dgxIosGenerate"></div><figcaption>Generate, filled in</figcaption></figure></div></div>
-    <div class="dgx-move dgx-ai"><h3>Where I used AI</h3><p>Digix was designed by hand in 2021. For this page, I used AI (Claude in Figma) to create the redesigned screens and to recreate the older ones.</p><p class="q-note">Maps: <a href="https://www.npmjs.com/package/@svg-maps/india" target="_blank" rel="noopener">@svg-maps/india</a>, adapted, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p></div>
   </div>
+</template>
+<template id="tpl-dgx-credit">
+  <div class="vis"><p class="q-note">Maps: <a href="https://www.npmjs.com/package/@svg-maps/india" target="_blank" rel="noopener">@svg-maps/india</a>, adapted, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p></div>
 </template>
 <template id="tpl-dgx-try">
   <div class="vis">
@@ -2738,7 +2739,8 @@ const CASES = [
         body: ["I was about a year and a half into design when we built Digix. The job it did was right, but the screens could be much clearer. I'd start by watching someone from an operations team put a report together, and I'd track how many reports still get asked for by email.", "Then I'd rework the screens. I've drawn that part, and it's what you see in the prototype above."],
         custom: ["tpl-dgx-now"] },
       { name: "What happened", head: "AMCs liked doing it themselves",
-        body: ["Digix went live around December 2021 or January 2022. Generating a report went from around half a day to about 3 to 7 minutes. Those times are approximate.", "The feedback that reached us was that AMCs liked making reports themselves instead of asking for them. I don't have usage numbers, so I'm not claiming any."] }
+        body: ["Digix went live around December 2021 or January 2022. Generating a report went from around half a day to about 3 to 7 minutes. Those times are approximate.", "The feedback that reached us was that AMCs liked making reports themselves instead of asking for them. I don't have usage numbers, so I'm not claiming any."],
+        custom: ["tpl-dgx-credit"] }
     ]
   },
   {
