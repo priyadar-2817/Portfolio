@@ -660,6 +660,8 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 @media (prefers-reduced-motion: reduce){.sec-head h2.mask,.writing-top h2.mask,.contact h2.mask{clip-path:none;transform:none}}
 
 /* Digix case study */
+.case-hero h1 em.nowrap{white-space:nowrap}
+.case[data-route="case-digix"] .case-hero h1{max-width:none}
 .dgx-note{padding:16px 20px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--surface);font-weight:500;max-width:70ch}
 .dgx-move{margin-top:56px}
 .dgx-move h3{font-size:clamp(20px,2vw,26px);line-height:1.2;margin:0 0 8px;font-weight:600}
@@ -1335,7 +1337,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
             <div class="scard-top"><span class="idx">05 / 05</span><span class="badge">Web and iPhone</span></div>
             <span class="co">KFINTECH · DIGIX</span>
             <h3>An automated builder for compliance reports</h3>
-            <p>Operations teams at asset management companies used to email KFintech and wait for every report. Digix let them build their own.</p>
+            <p>Operations teams at asset management companies used to email KFintech and wait for every report. Digix lets them build their own.</p>
             <div class="outcomes"><span><b>~3–7 min</b> per report, from about half a day</span><span><b>Self-serve</b> for AMCs</span></div>
             <div class="tags"><span>Fintech</span><span>Reporting</span><span>Compliance</span></div>
             <span class="viewcase">Open case study <i>→</i></span>
@@ -2693,8 +2695,8 @@ const CASES = [
     id: "case-digix", n: "05", tint: "#1B2B4B", depth: "Full case study",
     real: "The original web app, recreated in Figma. The figures in the screens are illustrative.",
     kicker: "Case study 05 · KFintech · Digix · 2021", crumb: "05 · KFintech · Digix",
-    title: "An automated builder for <em>compliance reports</em>",
-    lede: "Digix let asset management companies (AMCs) build their own regulatory and business reports, which they used to request from KFintech by email.",
+    title: "An automated builder for <em class='nowrap'>compliance reports</em>",
+    lede: "Digix lets asset management companies (AMCs) build their own regulatory and business reports, which they used to request from KFintech by email.",
     cover: { main: "dgxV2Home", url: "Digix · recreated" },
     tldr: { role: "Dedicated designer, web app. Co-designed the iPhone app.", team: "3-person UX team, KFintech's first in-house", timeline: "3 months from research to final designs. Live around the end of 2021", industry: "Fintech · Mutual funds", problem: "When an AMC needed a report, someone from its operations team emailed KFintech and waited.", result: "A report took about 3 to 7 minutes to generate, down from around half a day" },
     chapters: [
