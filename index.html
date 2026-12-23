@@ -668,6 +668,7 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .dgx-move{margin-top:48px}
 .dgx-move h3{font-size:clamp(20px,2vw,26px);line-height:1.2;margin:0 0 8px;font-weight:600}
 .dgx-move>p{max-width:64ch;margin:0 0 20px;color:color-mix(in srgb,var(--ink) 84%,var(--muted))}
+.dgx-ai{border-top:1px solid var(--line);padding-top:28px}.dgx-ai p{margin-bottom:0}
 .dgx-early{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}
 .dgx-early figcaption b{display:block;color:var(--ink);font-weight:600;font-size:16px}
 .dgx-early figure,.dgx-phones figure{margin:0}
@@ -1911,6 +1912,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
     <div class="dgx-move"><h3>Phone screens (designed for iPhone)</h3><p>Generate opens with the next due filing already filled in. The map shades each state by its share of assets, where the old one used overlapping pins.</p>
       <div class="dgx-phones"><figure><div class="sw" data-screen="dgxIosHome"></div><figcaption>Home</figcaption></figure><figure><div class="sw" data-screen="dgxIosMap"></div><figcaption>Assets by state</figcaption></figure><figure><div class="sw" data-screen="dgxIosGenerate"></div><figcaption>Generate, filled in</figcaption></figure></div>
       <p class="q-note">Map adapted from <a href="https://www.npmjs.com/package/@svg-maps/india" target="_blank" rel="noopener">@svg-maps/india</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p></div>
+    <div class="dgx-move dgx-ai"><h3>Where I used AI</h3><p>Digix was designed by hand in 2021. For this page, I used AI (Claude in Figma) to create the redesigned screens and to recreate the older ones.</p></div>
   </div>
 </template>
 <template id="tpl-dgx-try">
@@ -2721,9 +2723,7 @@ const CASES = [
         body: ["I was about a year and a half into design when we built Digix. The job it did was right, but the screens could be much clearer. I'd start by watching someone from an operations team put a report together, and I'd track how many reports still get asked for by email.", "Then I'd rework the screens. I've drawn that part, and you can click through it here."],
         custom: ["tpl-dgx-try", "tpl-dgx-now"] },
       { name: "What happened", head: "AMCs liked doing it themselves",
-        body: ["Digix went live around December 2021 or January 2022. Generating a report went from around half a day to about 3 to 7 minutes. Those times are approximate.", "The feedback that reached us was that AMCs liked making reports themselves instead of asking for them. I don't have usage numbers, so I'm not claiming any."] },
-      { name: "AI workflow", head: "How I used AI",
-        body: ["The original was designed by hand. I can't log in to Digix any more, so I worked with Claude in Figma to recreate the web app and redraw the early layouts, using my early files and the Digix style guide.", "The screens I'd build now were made with Claude too, with App Store screenshots as the reference for the phone app. It built the screens and I directed them.", "I turned down an early version because it ignored the style guide. Later I asked where a user would actually click to report a bug, because the design didn't say. That added a clear way in from the error message and the sidebar. I also had date ranges replaced with quarters."] }
+        body: ["Digix went live around December 2021 or January 2022. Generating a report went from around half a day to about 3 to 7 minutes. Those times are approximate.", "The feedback that reached us was that AMCs liked making reports themselves instead of asking for them. I don't have usage numbers, so I'm not claiming any."] }
     ]
   },
   {
