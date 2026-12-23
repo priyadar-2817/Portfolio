@@ -681,8 +681,8 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .dgx-app{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}.dgx-app figcaption{margin-top:28px;line-height:1.5}.dgx-app figcaption b{display:block;color:var(--ink);font-weight:600;font-size:16px;margin:2px 0}.dgx-app .n{display:block;font-family:var(--mono);font-size:12px;color:var(--accent)}.dgx-appcap{margin-top:72px}
 .dgx-try{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .dgx-try>div{border:1px solid var(--line);border-radius:20px;background:var(--surface);padding:24px;display:grid;gap:16px;align-content:space-between;justify-items:start}
-.dgx-try b{font-weight:600}.dgx-try p{margin:4px 0 0;color:var(--muted)}
-@media (max-width:760px){.dgx-early,.dgx-try{grid-template-columns:1fr}.dgx-app.dgx-phones{grid-template-columns:repeat(4,72%)}.dgx-app figcaption{margin-top:16px}.dgx-phones{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:24px}.dgx-phones figure{scroll-snap-align:start}.dgx-phones img{filter:none}}
+.dgx-try1{grid-template-columns:1fr;margin-top:24px}.dgx-try1>div{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px 32px}.dgx-try b{font-weight:600}.dgx-try p{margin:4px 0 0;color:var(--muted)}
+@media (max-width:760px){.dgx-try1{margin-top:40px}.dgx-try1>div{grid-template-columns:1fr}.dgx-early,.dgx-try{grid-template-columns:1fr}.dgx-app.dgx-phones{grid-template-columns:repeat(4,72%)}.dgx-app figcaption{margin-top:16px}.dgx-phones{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:24px}.dgx-phones figure{scroll-snap-align:start}.dgx-phones img{filter:none}}
 /* ===== v4: case study system ===== */
 ::view-transition-group(case-art){animation-duration:.75s;animation-timing-function:cubic-bezier(.2,.75,.2,1)}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
@@ -1901,6 +1901,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
         </div><div class="sc-progress"><i></i></div></div>
       </div>
     </div>
+    <div class="dgx-try dgx-try1"><div><div><b>Click through the web app</b><p>Try this: open Report Builder, pick AUM &amp; flows by scheme, run it, then schedule it. It's a Figma prototype, not the live product.</p></div><a class="btn primary" href="https://www.figma.com/proto/mcp7BNRD3lXPZF7AjG8rVf/Digix-case-study?page-id=42-1028&amp;node-id=42-1226&amp;starting-point-node-id=42-1226&amp;scaling=scale-down" target="_blank" rel="noopener">Open the prototype <span class="arr">→</span></a></div></div>
     <div class="vis-cap dgx-appcap"><span>The original phone app (designed for iPhone)</span><span><a href="https://apps.apple.com/in/app/digix/id1581729142" target="_blank" rel="noopener">See it on the App Store</a></span></div>
     <div class="dgx-phones dgx-app">
       <figure><div class="sw" data-screen="dgxAppHome"></div><figcaption><span class="n">HOME</span><b>Where the money sits</b>Total assets, inflows and outflows first, then a chart and schemes for each asset class.</figcaption></figure>
