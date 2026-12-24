@@ -1135,16 +1135,15 @@ html[data-style="notebook"] .viewcase i{background:var(--panel)!important;color:
 .nb-avail{display:none}
 html[data-style="notebook"] .nb-avail{display:inline-block;margin:10px 0 0;font-size:14px;font-weight:600;color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent);padding:5px 12px;border-radius:99px}
 html[data-style="notebook"][data-theme="dark"] .sw img,html[data-style="notebook"][data-theme="dark"] .tile img{filter:brightness(.88)}
-.kw-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.kw{margin:0;padding:28px 30px;border-radius:20px;background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:22px;position:relative}
-.kw blockquote{margin:0;max-width:none;font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:clamp(19px,1.6vw,23px);line-height:1.4;text-transform:none;letter-spacing:0}
-.kw-wide{grid-column:1/-1}.kw-wide blockquote p{margin:0 0 .7em;max-width:62ch;font:inherit;color:inherit}.kw-wide blockquote p:last-child{margin-bottom:0}
+.kw-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.kw{margin:0;padding:24px 24px 22px;border-radius:20px;background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:18px;position:relative}
+html[data-style] .kw blockquote{margin:0;max-width:none;font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:clamp(18px,1.35vw,19px);line-height:1.45;text-transform:none;letter-spacing:0}
 .kw figcaption{display:flex;flex-direction:column;gap:2px;font-size:14px}
 .kw figcaption b{font-weight:700;color:var(--ink)}
 .kw figcaption span{color:var(--muted)}
 html[data-style="notebook"] .kw::before{content:"";position:absolute;top:-10px;left:36px;width:70px;height:20px;background:rgba(245,207,92,.8);transform:rotate(-4deg)}
 html[data-style="notebook"][data-theme="dark"] .kw::before{background:rgba(232,190,80,.5)}
-@media (max-width:760px){.kw-grid{grid-template-columns:1fr}}
+@media (max-width:900px){.kw-grid{grid-template-columns:1fr}}
 html[data-style="notebook"] .ch-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))!important;align-items:center!important;gap:clamp(28px,4vw,56px)}
 html[data-style="notebook"] .tldr-card{padding:18px 22px!important}
 html[data-style="notebook"] .tldr-card dl{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px 18px;margin-top:10px}
@@ -1461,7 +1460,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
   <div class="wrap">
     <div class="sec-head rv"><h2 id="kwTitle">Kind <em>words</em></h2><p>Recommendations from people I've worked with at Knit, from LinkedIn.</p></div>
     <div class="kw-grid">
-      <figure class="kw kw-wide rv"><blockquote><p>“Priyadarshi built Knit's design language and processes in the middle of real startup chaos: shifting priorities, working with founders, and engineering. He kept everyone aligned.</p><p>He created Knit's design language and design process from scratch: the components and patterns. He turned that work into playbooks the rest of the team could follow.</p><p>If you need someone who can bring order to an early-stage team and build systems that keep working as you grow, Priyadarshi is the person.”</p></blockquote>
+      <figure class="kw rv"><blockquote>“He created Knit's design language and design process from scratch: the components and patterns. He turned that work into playbooks the rest of the team could follow. If you need someone who can bring order to an early-stage team and build systems that keep working as you grow, Priyadarshi is the person.”</blockquote>
         <figcaption><b>Gaurav Bhawnani</b><span>Founder at Knit · managed me directly</span></figcaption></figure>
       <figure class="kw rv"><blockquote>“He has a strong sense of the user's perspective and is very good at making a complex, technical product feel simple and intuitive. He works closely with engineering and product, takes real ownership of his work, and consistently delivers thoughtful, high-quality design.”</blockquote>
         <figcaption><b>Kunal Mishra</b><span>Founder at Knit</span></figcaption></figure>
