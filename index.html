@@ -679,6 +679,7 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .dgx-phones .sw{background:transparent;overflow:visible}
 .dgx-phones img{filter:drop-shadow(0 24px 30px rgba(10,6,2,.35))}
 .dgx-app{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}.dgx-app figcaption{margin-top:28px;line-height:1.5}.dgx-app figcaption b{display:block;color:var(--ink);font-weight:600;font-size:16px;margin:2px 0}.dgx-app .n{display:block;font-family:var(--mono);font-size:12px;color:var(--accent)}.dgx-appcap{margin-top:72px}
+.hero-proto{margin:24px 0 0}
 .ob-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}.ob-two figure{margin:0}.ob-two figcaption{margin-top:12px;font-size:14px;color:var(--muted)}@media (max-width:760px){.ob-two{grid-template-columns:1fr}}
 .dgx-try{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .dgx-try>div{border:1px solid var(--line);border-radius:20px;background:var(--surface);padding:24px;display:grid;gap:16px;align-content:space-between;justify-items:start}
@@ -2602,6 +2603,7 @@ const CASES = [
     kicker: "Case study 01 · Knit · Unified API onboarding · 2026", crumb: "01 · Knit · Unified API onboarding",
     title: "Onboarding that stopped needing an <em>engineer</em>",
     lede: "Knit's Unified API is its flagship product. Its onboarding asked every new user to set up a webhook before they had seen a single API call work. Most couldn't, so they raised a ticket and waited for one of our engineers. V2 put a working API call first and made the webhook optional. V2.1 followed, with the same five steps and less work in each. Most of the screens here are V2.1, and the results are from V2.",
+    proto: { label: "Try the V2.1 prototype", href: "https://www.figma.com/proto/i6G54wWyXzQsJJtn0wGx4x/Knit-onboarding-redesign?page-id=0%3A1&amp;node-id=14-3622&amp;starting-point-node-id=14%3A3622&amp;scaling=scale-down&amp;content-scaling=fixed&amp;hide-ui=1" },
     cover: { main: "obV3Tested", url: "app.getknit.dev/getting-started" },
     tldr: { role: "Sole product designer", team: "1 founder, 1 front-end engineer, with regular CTO reviews", timeline: "About 2–3 weeks design, about a month build. V2 live late April 2026, V2.1 designed after it", industry: "B2B SaaS · Developer Tools", problem: "Step 2 of onboarding was a required webhook. Most people stalled there and needed an engineer to get set up.", result: "With V2, twice as many new users get past setup on day one (16% → 32%), with a first API call in about 6 minutes" },
     chapters: [
@@ -2887,7 +2889,7 @@ function renderCases() {
     art.className = "case"; art.dataset.route = c.id; art.dataset.crumb = c.crumb; art.hidden = true;
     art.innerHTML = `
       <header class="case-hero"><div class="ch-grid">
-        <div><span class="eyebrow">${c.kicker}</span><h1>${c.title}</h1><p class="lede">${c.lede}</p><div class="hero-meta"><span>${c.depth}</span><span class="rt"></span><span>${num} chapters</span></div></div>
+        <div><span class="eyebrow">${c.kicker}</span><h1>${c.title}</h1><p class="lede">${c.lede}</p><div class="hero-meta"><span>${c.depth}</span><span class="rt"></span><span>${num} chapters</span></div>${c.proto ? `<p class="hero-proto"><a class="btn primary" href="${c.proto.href}" target="_blank" rel="noopener">${c.proto.label} <span class="arr">→</span></a></p>` : ""}</div>
         <aside class="tldr-card" aria-label="Summary" data-lens-title="Satisficing" data-lens="Most reviewers decide within a minute. This card gives them enough to decide well without reading another word."><span class="mono tl-k">THE 15-SECOND VERSION</span><dl>
           ${field("Role", t.role)}${field("Team", t.team)}${field("Timeline", t.timeline)}${field("Industry", t.industry, "ind")}${field("Problem", t.problem, "full")}</dl>
           <div class="tl-result"><span class="mono">HEADLINE RESULT</span>${t.result ? `<b>${t.result}</b>` : (D ? `<b class="miss">Add your headline result</b>` : "")}</div></aside>
