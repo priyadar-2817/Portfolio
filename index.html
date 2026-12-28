@@ -786,6 +786,16 @@ h2.miss{opacity:.4;display:block;width:max-content;max-width:100%}
 .insight b{display:block;font-weight:500;font-size:17px;line-height:1.3}
 .insight p{margin:8px 0 0;font-size:15px;color:var(--muted);line-height:1.55}
 .ch .insights{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (min-width:1021px){.ch .insights:has(+ .cctraps){grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cctraps-in{margin:0 0 20px;max-width:64ch;color:var(--muted);line-height:1.6}
+.cctr-h,.cctr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px}
+.cctr-h{padding-bottom:10px;font-size:13px;color:var(--muted)}
+.cctr{padding:18px 0;border-top:1px solid var(--line)}
+.cctr p{margin:4px 0 0;font-size:15px;line-height:1.55;color:var(--muted)}
+.cctr .v{margin:0;font-size:16px;color:var(--ink)}
+.cctr a{font-size:17px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.cctr a:hover{text-decoration-color:currentColor}
+@media (max-width:700px){.cctr-h{display:none}.cctr{grid-template-columns:1fr;gap:10px}}
 @media (max-width:1020px){.ch .insights{grid-template-columns:1fr}}
 
 /* ===== Data Syncs case ===== */
@@ -2119,6 +2129,17 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
     <p class="q-note">Five of thirteen steps run without anyone. The stops sit where a wrong guess would spread through the rest of the build.</p>
   </div>
 </template>
+<template id="tpl-cc-traps">
+  <div class="vis cctraps">
+    <div class="vis-cap"><span>Four traps this agent avoids</span><span>From my side project</span></div>
+    <p class="cctraps-in">Agent Dark Patterns is my list of twelve ways AI agents mislead people. These four are the easiest to fall into when an agent builds something for you.</p>
+    <div class="cctr-h" aria-hidden="true"><span>The trap</span><span>What V1 does instead</span></div>
+    <div class="cctr"><div><a href="https://agent-dark-patterns.vercel.app/#approval-fatigue" target="_blank" rel="noopener">Approval fatigue <span aria-hidden="true">↗</span></a><p>So many prompts that people stop reading them.</p></div><p class="v">It asks only where a wrong guess would spread. Five of the thirteen steps run without anyone.</p></div>
+    <div class="cctr"><div><a href="https://agent-dark-patterns.vercel.app/#false-completion" target="_blank" rel="noopener">False completion <span aria-hidden="true">↗</span></a><p>“All done!” when only part of it is.</p></div><p class="v">It says “I built 2 of 3”, and explains what stopped the third.</p></div>
+    <div class="cctr"><div><a href="https://agent-dark-patterns.vercel.app/#confidence-theatre" target="_blank" rel="noopener">Confidence theatre <span aria-hidden="true">↗</span></a><p>Sounding just as sure when it's wrong.</p></div><p class="v">Every endpoint links to its source, and a field with no match is flagged in amber.</p></div>
+    <div class="cctr"><div><a href="https://agent-dark-patterns.vercel.app/#almost-fixed-loop" target="_blank" rel="noopener">The almost-fixed loop <span aria-hidden="true">↗</span></a><p>“Nearly there”, over and over.</p></div><p class="v">After three docs sources fail, it says plainly that it can't build the connector.</p></div>
+  </div>
+</template>
 <template id="tpl-cc-chain">
   <div class="vis">
     <div class="vis-cap"><span>The docs fallback chain</span><span>No silent failures</span></div>
@@ -2678,7 +2699,7 @@ const CASES = [
         body: ["In V1 the middle of the screen holds one decision at a time. The panel on the right shows how far along the connector is, and lists everything the agent did and where it looked. Failures got the most changes: a failed build now explains the reason and what to do about it, and a failed test can be run again with a different account."],
         custom: ["tpl-cc-versions"] },
       { name: "The flow", head: "Seven moments, each with a pattern",
-        lede: "Each moment is labelled with the agentic UX pattern it uses. The conversation runs down the middle, with structured cards inline, so the developer always sees what the agent found before it acts on it.",
+        lede: "Each moment is labelled with the agentic UX pattern it uses. The conversation runs down the middle, with structured cards inline, so the developer always sees what the agent found before it acts on it. I keep a wider library of 64 agent patterns in <a href=\"https://the-control-room-two.vercel.app/#library\" target=\"_blank\" rel=\"noopener\">The Control Room</a>.",
         custom: ["tpl-cc-flow", "tpl-cc-wait"] },
       { name: "Decisions & trade-offs", head: "What changed along the way",
         decisions: [
@@ -2693,7 +2714,8 @@ const CASES = [
         custom: ["tpl-cc-chain", "tpl-cc-fail"] },
       { name: "Building trust", head: "How the agent shows its work",
         lede: "People trust an agent when they can check it. None of these are extra screens. They're small details on the screens already there.",
-        insights: [["Where it came from", "The app card says “Found on the web”, and every endpoint has a Source link. The activity list shows each page the agent read, and when."], ["How complete it is", "Each API in the mapping shows “4 of 4 matched”, or 3 of 4 in amber. The developer sees the gap without opening anything."], ["A way to check", "Every API description links to its page in Knit's docs, so a developer can compare the agent's choice with the source in one click."], ["Where it stands", "While it works, every API carries its own status: testing, paused, tested, failed, published. Nobody has to wonder if it's stuck."], ["A hand-off to a teammate", "If the developer doesn't have the credentials, they share a link to the form. The agent waits for that person and carries on."], ["An easy way out", "A connector is just a set of API calls. In Apps it can be switched off, and its APIs and data models edited, at any time."]] },
+        insights: [["A way to check", "Every API description links to its page in Knit's docs, so a developer can compare the agent's choice with the source in one click."], ["Where it stands", "While it works, every API carries its own status: testing, paused, tested, failed, published. Nobody has to wonder if it's stuck."], ["A hand-off to a teammate", "If the developer doesn't have the credentials, they share a link to the form. The agent waits for that person and carries on."], ["An easy way out", "A connector is just a set of API calls. In Apps it can be switched off, and its APIs and data models edited, at any time."]],
+        custom: ["tpl-cc-traps"] },
       { name: "What stayed human", head: "Where the developer has the final say",
         insights: [["The app", "The agent can find the wrong BlackLine. The developer confirms it's the right one before anything is built."], ["The scope", "Which APIs and data models to build. They're pre-selected from what the customer already uses, but the developer decides."], ["The endpoints", "The developer checks what the agent read from the docs, because everything after depends on it."], ["The mapping", "Which Knit field goes where. Unmapped fields are flagged and never quietly guessed."], ["Credentials", "Test credentials come from a person, or from a teammate through the share link."], ["What to publish", "When a test fails, the developer chooses. The agent never publishes a failed API on its own."]] },
       { name: "Reflection", head: "What I'd watch once it ships",
