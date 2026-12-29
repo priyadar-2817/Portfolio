@@ -702,6 +702,8 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .tldr-card .full{grid-column:1/-1}
 .tl-result{margin-top:16px;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}
 .tl-result .mono{font-size:12px;letter-spacing:.07em;opacity:.55}
+.tl-note,.tldr-card .full dd{text-wrap:pretty}
+.tl-note{margin:12px 0 0;font-size:14px;line-height:1.45;opacity:.8}
 .tl-result b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(26px,2.5vw,36px);line-height:1.08;margin-top:8px}
 .miss{opacity:.6;font-style:normal;border-bottom:1px dashed currentColor;display:inline-block}
 h2.miss{opacity:.4;display:block;width:max-content;max-width:100%}
@@ -833,7 +835,8 @@ h2.miss{opacity:.4;display:block;width:max-content;max-width:100%}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fn{--cb:#6E8FD0;--ca:#C9714C}}
 .fn-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:20px}
 .fn-top h4{margin:0;font-weight:500;font-size:17px}
-.fn-legend{display:flex;gap:16px;font-size:14px;color:var(--muted)}
+.fn-legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--muted)}
+.fn-legend span,.vis-cap span:last-child:not(:first-child){white-space:nowrap}
 .fn-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 .fn-row{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);gap:20px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
 .fn-row > div:first-child b{display:block;font-weight:500;font-size:15px}
@@ -845,6 +848,7 @@ h2.miss{opacity:.4;display:block;width:max-content;max-width:100%}
 .fn-bar.b i{background:var(--cb)}.fn-bar.a i{background:var(--ca)}
 .fn-bar em{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--ink);white-space:nowrap}
 .fn-bar.none i{width:0!important}
+.fn-bar.none{gap:0}
 .fn-bar.none em{color:var(--muted)}
 .fn-bar .tt{position:absolute;left:0;bottom:calc(100% + 6px);z-index:3;background:#16161D;color:#F3F3F7;font-size:12px;line-height:1.45;padding:8px 12px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
 .fn-bar:hover .tt,.fn-bar:focus .tt{opacity:1}
@@ -1170,7 +1174,7 @@ html[data-style="notebook"] .ch-grid{grid-template-columns:repeat(auto-fit,minma
 html[data-style="notebook"] .tldr-card{padding:18px 22px!important}
 html[data-style="notebook"] .tldr-card dl{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px 18px;margin-top:10px}
 html[data-style="notebook"] .tldr-card .full{grid-column:1/-1}
-@media (max-width:640px){html[data-style="notebook"] .tldr-card dl{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){html[data-style="notebook"] .tldr-card dl{grid-template-columns:1fr 1fr}html[data-style="notebook"] .tldr-card dl>:nth-child(3){grid-column:1/-1}}
 html[data-style="notebook"] .tldr-card dd{overflow-wrap:break-word;min-width:0}
 html{overflow-x:clip}
 .case-scroll{overflow-x:clip}
@@ -1313,7 +1317,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
       <article class="scard" style="--i:3">
         <div class="scard-in">
           <div class="scard-copy">
-            <div class="scard-top"><span class="idx">03 / 05</span><span class="badge live">Live in production</span></div>
+            <div class="scard-top"><span class="idx">03 / 05</span><span class="badge live">V2 live · V2.1 designed</span></div>
             <span class="co">KNIT · DATA SYNCS</span>
             <h3>From the system's view to the customer's question</h3>
             <p>I designed Knit's first Syncs screens around how engineering saw the system. A year later I redesigned them around the question customers kept asking: which record broke, and where?</p>
@@ -1322,7 +1326,7 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
             <span class="viewcase">Open project <i>→</i></span>
           </div>
           <div class="scard-art" style="--tint:#1F4B3E">
-            <div class="layer l1 nb-only" data-depth="-40"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>app.getknit.dev/syncs</span></div><div class="sw" data-screen="syncsNewRun"></div></div></div><div class="layer l2 nb-extra" data-depth="-20"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>app.getknit.dev/syncs</span></div><div class="sw" data-screen="syncsNewRecord"></div></div></div><div class="mini-dp" aria-hidden="true"><svg viewBox="0 0 1000 260">
+            <div class="layer l1 nb-only" data-depth="-40"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>V2.1 prototype</span></div><div class="sw" data-screen="syV21Run"></div></div></div><div class="layer l2 nb-extra" data-depth="-20"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>V2.1 prototype</span></div><div class="sw" data-screen="syV21Record"></div></div></div><div class="mini-dp" aria-hidden="true"><svg viewBox="0 0 1000 260">
               <path class="mw" d="M215 140 H425"/><path class="mw" d="M575 140 H785"/>
               <path class="ml a" d="M215 140 H425"/><path class="ml b" d="M575 140 H785"/>
               <g class="md"><circle cx="200" cy="140" r="13"/></g>
@@ -1683,6 +1687,36 @@ html[data-style="ink"] .hero h1 em{color:#F5CF5C}
         <div class="hs-item" data-k="3"><i>4</i><div><b>What was processed</b><span>Which data models were processed for this record, with a tick for each. Never the values, because Knit doesn't keep them.</span></div></div>
       </div>
     </div>
+  </div>
+</template>
+
+<template id="tpl-sy-v21">
+  <div class="vis">
+    <div class="vis-cap"><span>The same run in both versions</span><span>Record 101 failed</span></div>
+    <div class="ob-two">
+      <figure><p class="ob-tag"><b>V2</b> Live since March 2026</p><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>app.getknit.dev/syncs</span></div><div class="sw" data-screen="syncsNewRun"></div></div><figcaption>The summary says every record was processed. The one that failed is a row in the table, above hundreds that worked.</figcaption></figure>
+      <figure><p class="ob-tag"><b>V2.1</b> Designed, not live yet</p><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>V2.1 prototype</span></div><div class="sw" data-screen="syV21Run"></div></div><figcaption>998 of 1,000 reached the webhook. The page says which side stopped the other two, and opens on those two.</figcaption></figure>
+    </div>
+  </div>
+  <div class="vis">
+    <div class="vis-cap"><span>V2.1, from the list to the record</span><span>Scroll to step through</span></div>
+    <div class="scrolly" style="--steps:5" data-scrolly>
+      <div class="scrolly-in">
+        <div class="steps">
+          <div class="step on"><span class="n">LEVEL 1 · LIST</span><b>See what needs you first</b><span>Each sync shows how its last run went. The two with problems sit on top, with a tab of their own.</span></div>
+          <div class="step"><span class="n">LEVEL 2 · JOB</span><b>Spot the bad days</b><span>One strip shows the last 30 runs. The table keeps V2's columns, with a clearer result for each run.</span></div>
+          <div class="step"><span class="n">LEVEL 3 · RUN</span><b>Which side stopped it</b><span>What Knit read on the left, what the webhook accepted on the right. The table opens on the records that weren't delivered.</span></div>
+          <div class="step"><span class="n">LEVEL 4 · RECORD</span><b>Start at the step that broke</b><span>What the 404 means and who has to fix it, then the input and output as JSON. Each field says true or false, because Knit still doesn't store the values.</span></div>
+          <div class="step"><span class="n">WHEN A RUN FAILS</span><b>Say who needs to act</b><span>Here a customer's sign-in has expired, so nothing was read or sent. The page says so and links to that account.</span></div>
+        </div>
+        <div class="sc-stage"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>V2.1 prototype</span></div>
+          <div class="sc-screens" style="aspect-ratio:1440/900"><div class="sw on" data-screen="syV21List"></div><div class="sw" data-screen="syV21Job"></div><div class="sw" data-screen="syV21Run"></div><div class="sw" data-screen="syV21Record"></div><div class="sw" data-screen="syV21Failed"></div></div>
+        </div><div class="sc-progress"><i></i></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="vis">
+    <div class="dgx-try dgx-try1"><div><div><b>Click through V2.1</b><p>Try this: open Northwind, then the 5 November run, then Record 101.</p></div><a class="btn primary" href="https://www.figma.com/proto/m0ffCIuT4M3mA8SwxLc43I/Knit-data-syncs-redesign?page-id=1%3A2&amp;node-id=3-570&amp;starting-point-node-id=3%3A570&amp;scaling=scale-down&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener">Open the prototype <span class="arr">→</span></a></div></div>
   </div>
 </template>
 
@@ -2392,6 +2426,11 @@ const CONFIG = {
     syncsNewJob: "assets/syncs-new-job.webp",
     syncsNewRun: "assets/syncs-new-run.webp",
     syncsNewRecord: "assets/syncs-new-record.webp",
+    syV21List: "assets/syncs-v21-list-3.webp",
+    syV21Job: "assets/syncs-v21-job-4.webp",
+    syV21Run: "assets/syncs-v21-run-4.webp",
+    syV21Record: "assets/syncs-v21-record-5.webp",
+    syV21Failed: "assets/syncs-v21-failed-4.webp",
     syncsExAll: "assets/syncs-explored-all-runs.webp",
     syncsExPanel: "assets/syncs-explored-side-panel.webp",
     syncsExA: "assets/syncs-ex-a.webp",
@@ -2601,7 +2640,7 @@ curl https://api.getknit.dev/v1.0/hris/employees \\
     <div class="s-card"><table class="s-table"><tr><th>Employee</th><th>Manager</th><th>Self review</th><th>Manager review</th><th>Progress</th></tr>
       ${[["Ananya R.","Vikram S.","ok","Submitted","run","In progress",70],["Rohan M.","Vikram S.","ok","Submitted","ok","Submitted",100],["Meera K.","Priya N.","ok","Submitted","wait","Not started",35],["Arjun T.","Priya N.","wait","Due in 2 days","wait","Not started",10]].map(r => `<tr><td><span class="s-app"><span class="avatar" style="background:#C98BA0">${r[0][0]}</span>${r[0]}</span></td><td>${r[1]}</td><td>${st(r[2], r[3])}</td><td>${st(r[4], r[5])}</td><td><div style="width:120px;height:6px;border-radius:3px;background:#EEF0F4"><div style="width:${r[6]}%;height:100%;border-radius:3px;background:#D9577A"></div></div></td></tr>`).join("")}</table></div></div></div>`
 };
-const SCREEN_NAMES = { dgxV2Home:"Original Digix · Home", dgxV2Builder:"Original Digix · report builder", dgxV2Schedule:"Original Digix · schedule a report", dgxV2Audit:"Original Digix · audit", dgxAppHome:"Original Digix phone app · Home", dgxAppReports:"Original Digix phone app · regulatory reports", dgxAppMap:"Original Digix phone app · assets on a map", dgxAppScheduled:"Original Digix phone app · scheduled reports", dgxHome:"Digix · Home", dgxBuilder:"Digix · report builder with live preview", dgxChecks:"Digix · checks before filing", dgxIosHome:"Digix for iPhone · Home", dgxIosMap:"Digix for iPhone · assets by state", dgxIosGenerate:"Digix for iPhone · make a report", dgxLayout1:"Early report builder layout, values on top and dimensions at the side", dgxLayout2:"Early report builder layout, one list with a switch", dgxLayout3:"Early report builder layout, two lists facing each other", dgxLayout4:"Early report builder layout, everything on one page", heroDash:"Dashboard · insights", heroAccounts:"Integrated accounts", heroOrgs:"Organizations · health", heroAlerts:"Alert management", heroAlertLog:"Alerts · activity", heroAlertEdit:"Alert · threshold & recipients", heroValidation:"Data validation · AI rule", heroWelcome:"Workspace setup", heroApps:"App management", heroOauth:"App management · OAuth", obOldSc:"Old onboarding · categories", obOldSa1:"Old onboarding · sync required", obOldSync:"Old onboarding · sync setup steps", obNewApis:"New onboarding · select APIs", obNewTest:"New onboarding · setup and test", obNewTested:"New onboarding · first test call", obNewSync:"New onboarding · optional sync setup", obNewSummary:"New onboarding · summary", obNewEmbed:"New onboarding · embed", obV3Category:"Onboarding V2.1 · pick a category", obV3Apis:"Onboarding V2.1 · select APIs", obV3Connect:"Onboarding V2.1 · connect an app", obV3Tested:"Onboarding V2.1 · first call passed", obV3Summary:"Onboarding V2.1 · summary", obV3Personalize:"Onboarding V2.1 · personalize", obV3Dashboard:"Onboarding V2.1 · first dashboard", obV3SyncData:"Onboarding V2.1 · choose data and fields", obV3SyncEvents:"Onboarding V2.1 · test events delivered", obV3SyncFreq:"Onboarding V2.1 · sync frequency", obV3SyncOn:"Onboarding V2.1 · data sync on", logsEx1:"Logs exploration 01 · table first", logsEx2:"Logs exploration 02 · filter and inspect", logsEx3:"Logs exploration 03 · organization groups", syncsExA:"Syncs exploration A · table-first", syncsExB:"Syncs exploration B · split view", syncsExC:"Syncs exploration C · record page", auTrust:"Auth UI · trust screen", auCategory:"Auth UI · categories", auApps:"Auth UI · apps", auCreds:"Auth UI · credentials", auScopeOff:"Auth UI · scope", auScope:"Auth UI · scope", auScopeFields:"Auth UI · field scope", auMapEmpty:"Auth UI · map fields", auMapDone:"Auth UI · fields mapped", auStatus:"Auth UI · app status", auSuccess:"Auth UI · connected", auFailed:"Auth UI · connection failed", auPersonalize:"Personalize settings", auPersonalizeCode:"Personalize settings · code", logsV1:"Logs v1", logsV2:"Logs v2 · table", logsV2Filter:"Logs v2 · filter", logsV2Error:"Logs v2 · error details", logsV3Ask:"Logs v3 · Ask AI", logsV3Load:"Logs v3 · agent panel", logsV3Answer:"Logs v3 · agent answer", dashboard:"Unified API · Dashboard", accounts:"Integrated accounts", syncs:"Data syncs", activity:"Unified activity", before3:"Before: three products", picker:"Onboarding · pick a path", connect:"White-label connect", detail:"Live object detail", index:"Live objects index", quickstart:"Quickstart", digix:"DIGIX · Scheduler", review:"SuperBeings · Review cycle", syncsOldList:"Syncs v1 · list", syncsOldJob:"Syncs v1 · job", syncsOldRun:"Syncs v1 · run", syncsNewList:"Syncs v2 · list", syncsNewJob:"Syncs v2 · job", syncsNewRun:"Syncs v2 · run", syncsNewRecord:"Syncs v2 · record", syncsExAll:"Explored · all runs table", syncsExPanel:"Explored · side panel", syncsCropList:"Syncs v1 · list detail", syncsCropJob:"Syncs v1 · job detail", syncsCropRun:"Syncs v1 · run detail", syncsBaOld:"Syncs v1 · records table", syncsBaNew:"Syncs v2 · records table", ccStart:"Custom connector V1 · start", ccConfirm:"Custom connector V1 · confirm the app", ccApis:"Custom connector V1 · pick APIs", ccDocs:"Custom connector V1 · docs source", ccFindings:"Custom connector V1 · endpoints found", ccMapping:"Custom connector V1 · field mapping", ccBuildFail:"Custom connector V1 · one API not built", ccFirstFindings:"Custom connector first design · endpoints found", ccAuth:"Custom connector V1 · test credentials", ccTesting:"Custom connector V1 · testing", ccPublished:"Custom connector V1 · published", ccAppsCustom:"Apps V1 · custom connector", ccAppsDraft:"Apps V1 · draft connector", ccInput:"Custom connector V1 · agent needs input", ccDocsFail:"Custom connector V1 · web search failed", ccUnmapped:"Custom connector V1 · unmapped field", ccTestFail:"Custom connector V1 · test failed" };
+const SCREEN_NAMES = { syV21List:"Data syncs V2.1 · list", syV21Job:"Data syncs V2.1 · one sync and its runs", syV21Run:"Data syncs V2.1 · one run", syV21Record:"Data syncs V2.1 · one record", syV21Failed:"Data syncs V2.1 · a run that failed", dgxV2Home:"Original Digix · Home", dgxV2Builder:"Original Digix · report builder", dgxV2Schedule:"Original Digix · schedule a report", dgxV2Audit:"Original Digix · audit", dgxAppHome:"Original Digix phone app · Home", dgxAppReports:"Original Digix phone app · regulatory reports", dgxAppMap:"Original Digix phone app · assets on a map", dgxAppScheduled:"Original Digix phone app · scheduled reports", dgxHome:"Digix · Home", dgxBuilder:"Digix · report builder with live preview", dgxChecks:"Digix · checks before filing", dgxIosHome:"Digix for iPhone · Home", dgxIosMap:"Digix for iPhone · assets by state", dgxIosGenerate:"Digix for iPhone · make a report", dgxLayout1:"Early report builder layout, values on top and dimensions at the side", dgxLayout2:"Early report builder layout, one list with a switch", dgxLayout3:"Early report builder layout, two lists facing each other", dgxLayout4:"Early report builder layout, everything on one page", heroDash:"Dashboard · insights", heroAccounts:"Integrated accounts", heroOrgs:"Organizations · health", heroAlerts:"Alert management", heroAlertLog:"Alerts · activity", heroAlertEdit:"Alert · threshold & recipients", heroValidation:"Data validation · AI rule", heroWelcome:"Workspace setup", heroApps:"App management", heroOauth:"App management · OAuth", obOldSc:"Old onboarding · categories", obOldSa1:"Old onboarding · sync required", obOldSync:"Old onboarding · sync setup steps", obNewApis:"New onboarding · select APIs", obNewTest:"New onboarding · setup and test", obNewTested:"New onboarding · first test call", obNewSync:"New onboarding · optional sync setup", obNewSummary:"New onboarding · summary", obNewEmbed:"New onboarding · embed", obV3Category:"Onboarding V2.1 · pick a category", obV3Apis:"Onboarding V2.1 · select APIs", obV3Connect:"Onboarding V2.1 · connect an app", obV3Tested:"Onboarding V2.1 · first call passed", obV3Summary:"Onboarding V2.1 · summary", obV3Personalize:"Onboarding V2.1 · personalize", obV3Dashboard:"Onboarding V2.1 · first dashboard", obV3SyncData:"Onboarding V2.1 · choose data and fields", obV3SyncEvents:"Onboarding V2.1 · test events delivered", obV3SyncFreq:"Onboarding V2.1 · sync frequency", obV3SyncOn:"Onboarding V2.1 · data sync on", logsEx1:"Logs exploration 01 · table first", logsEx2:"Logs exploration 02 · filter and inspect", logsEx3:"Logs exploration 03 · organization groups", syncsExA:"Syncs exploration A · table-first", syncsExB:"Syncs exploration B · split view", syncsExC:"Syncs exploration C · record page", auTrust:"Auth UI · trust screen", auCategory:"Auth UI · categories", auApps:"Auth UI · apps", auCreds:"Auth UI · credentials", auScopeOff:"Auth UI · scope", auScope:"Auth UI · scope", auScopeFields:"Auth UI · field scope", auMapEmpty:"Auth UI · map fields", auMapDone:"Auth UI · fields mapped", auStatus:"Auth UI · app status", auSuccess:"Auth UI · connected", auFailed:"Auth UI · connection failed", auPersonalize:"Personalize settings", auPersonalizeCode:"Personalize settings · code", logsV1:"Logs v1", logsV2:"Logs v2 · table", logsV2Filter:"Logs v2 · filter", logsV2Error:"Logs v2 · error details", logsV3Ask:"Logs v3 · Ask AI", logsV3Load:"Logs v3 · agent panel", logsV3Answer:"Logs v3 · agent answer", dashboard:"Unified API · Dashboard", accounts:"Integrated accounts", syncs:"Data syncs", activity:"Unified activity", before3:"Before: three products", picker:"Onboarding · pick a path", connect:"White-label connect", detail:"Live object detail", index:"Live objects index", quickstart:"Quickstart", digix:"DIGIX · Scheduler", review:"SuperBeings · Review cycle", syncsOldList:"Syncs v1 · list", syncsOldJob:"Syncs v1 · job", syncsOldRun:"Syncs v1 · run", syncsNewList:"Syncs v2 · list", syncsNewJob:"Syncs v2 · job", syncsNewRun:"Syncs v2 · run", syncsNewRecord:"Syncs v2 · record", syncsExAll:"Explored · all runs table", syncsExPanel:"Explored · side panel", syncsCropList:"Syncs v1 · list detail", syncsCropJob:"Syncs v1 · job detail", syncsCropRun:"Syncs v1 · run detail", syncsBaOld:"Syncs v1 · records table", syncsBaNew:"Syncs v2 · records table", ccStart:"Custom connector V1 · start", ccConfirm:"Custom connector V1 · confirm the app", ccApis:"Custom connector V1 · pick APIs", ccDocs:"Custom connector V1 · docs source", ccFindings:"Custom connector V1 · endpoints found", ccMapping:"Custom connector V1 · field mapping", ccBuildFail:"Custom connector V1 · one API not built", ccFirstFindings:"Custom connector first design · endpoints found", ccAuth:"Custom connector V1 · test credentials", ccTesting:"Custom connector V1 · testing", ccPublished:"Custom connector V1 · published", ccAppsCustom:"Apps V1 · custom connector", ccAppsDraft:"Apps V1 · draft connector", ccInput:"Custom connector V1 · agent needs input", ccDocsFail:"Custom connector V1 · web search failed", ccUnmapped:"Custom connector V1 · unmapped field", ccTestFail:"Custom connector V1 · test failed" };
 
 const scaleQueue = new Set();
 const ro = new ResizeObserver(entries => entries.forEach(e => fit(e.target)));
@@ -2724,12 +2763,13 @@ const CASES = [
   },
   {
     id: "case-observability", n: "03", tint: "#1F4B3E", depth: "Full case study",
-    real: "Real product screens. Organization names and IDs are sample data.",
+    real: "V1 and V2 are the real product screens. V2.1 screens are from my Figma file. Organization names and IDs are sample data.",
     kicker: "Case study 03 · Knit · Data Syncs · 2026", crumb: "03 · Knit · Data Syncs redesign",
     title: "From the system's view to the customer's <em>question</em>",
-    lede: "Knit moves data between its customers' products and hundreds of other apps, on a schedule. I designed the first Syncs screens around how engineering saw that system. A year later, I redesigned them around the one question customers kept asking: which record broke, and where?",
-    cover: { main: "syncsNewRun", url: "app.getknit.dev/syncs/sj_…/sr_…", ring: [18.9, 43.6, 76.7, 4.9], flag: "Record 101 · <b>404 Not Found</b> · which step?" },
-    tldr: { role: "Sole product designer. I designed v1 as well.", team: "2 founders, 2 engineers", timeline: "8 weeks: 2 weeks design, 6 weeks build. Live 11 Mar 2026", industry: "B2B SaaS · Integrations", problem: "Customers could see that a sync ran, but not which record failed or which hop broke.", result: "About 1 in 4 sessions on a sync run now open the failing record, a level that didn't exist before" },
+    lede: "Knit moves data between its customers' products and other apps, on a schedule. I designed the first Syncs screens around the system, then redesigned them around what customers kept asking: which record broke, and where? V2 is live. V2.1 is next.",
+    proto: { label: "Try the V2.1 prototype", href: "https://www.figma.com/proto/m0ffCIuT4M3mA8SwxLc43I/Knit-data-syncs-redesign?page-id=1%3A2&amp;node-id=3-570&amp;starting-point-node-id=3%3A570&amp;scaling=scale-down&amp;content-scaling=fixed&amp;hide-ui=1" },
+    cover: { main: "syV21Run", url: "V2.1 prototype", ring: [21.5, 47.6, 75.9, 6.6], flag: "Record 101 · <b>404 Not Found</b> · at the webhook" },
+    tldr: { role: "Sole product designer. I designed v1 as well.", team: "2 founders,<br>2 engineers", timeline: "8 weeks: 2 weeks design, 6 weeks build. V2 live 11 Mar 2026", industry: "B2B SaaS · Integrations", problem: "Customers could see a sync ran, but not which record failed, or where.", result: "40% of sync job sessions now go on to a run, up from 29%", resultNote: "About 9 customers used the new record page in its first 12 days." },
     chapters: [
       { name: "Context & problem", head: "Our first version answered the wrong question.",
         body: ["A sync job copies data on a schedule, for example employees from BambooHR to a customer's webhook. Each run moves hundreds or thousands of records, and every record makes two hops: into Knit, then out to the webhook.", "I designed v1 of these screens a few months after the web app launched. As a team, we modelled them on how engineering described the system: jobs, runs, events triggered and events consumed. It was accurate. It just wasn't what customers needed once they started relying on it to debug.", "Then Knit's client base grew, and so did the questions about syncs. Every question the screens couldn't answer turned into a ticket or a support call, and more and more of the team's time went into debugging customers' syncs for them. That's when a redesign became necessary.", "The drill-down from list to job to run already existed. The trouble was what each level showed."],
@@ -2754,20 +2794,28 @@ const CASES = [
       { name: "Decisions & trade-offs", head: "Two calls that weren't obvious",
         decisions: [
           { q: "How do you help someone debug a record you've promised not to keep?", considered: "My first record page showed the actual payload at every step. When engineering pointed out that Knit doesn't store customer data, the first answer was a compromise: keep some transient data, only for runs still in progress or from roughly the last week.", chose: "No values at all. The page shows which data models were processed for that record, with a tick for each. You can see that employee_profile was processed, but never the name or country inside it.", why: "Knit sits between its clients and their own customers, and not storing that data is a product commitment. Even a week of transient data would have broken it, so we dropped the idea. A tick per data model is still enough to show where a record got stuck and what it affected.", tag: "Product commitment" },
-          { q: "Where should status live, and what should it say?", considered: "A status column on every sync job, the way most monitoring tables do it. And v1's single “All Consumed” state, in Knit's own vocabulary.", chose: "Status on runs only, with two end states: All Events Processed in amber and All Events Consumed in green. A tooltip explains the difference.", why: "A sync job is a recurring schedule, so status only makes sense for each run. And “done” meant two different things. Processed means Knit has handled every event, failures included, but the customer's side hasn't confirmed them all. Consumed means every event was signed for. Think of a parcel that's out for delivery versus one that's been signed for at the door.", cost: "A failing job doesn't show itself on the list, and people have one more state to learn. The first of those is in my reflection." }
+          { q: "Where should status live, and what should it say?", considered: "A status column on every sync job, the way most monitoring tables do it. And v1's single “All Consumed” state, in Knit's own vocabulary.", chose: "Status on runs only, with two end states: All Events Processed in amber and All Events Consumed in green. A tooltip explains the difference.", why: "A sync job is a recurring schedule, so status only makes sense for each run. And “done” meant two different things. Processed means Knit has handled every event, failures included, but the customer's side hasn't confirmed them all. Consumed means every event was signed for. Think of a parcel that's out for delivery versus one that's been signed for at the door.", cost: "A failing job doesn't show itself on the list, and people have one more state to learn. V2.1 fixes the first of those." }
         ],
         custom: ["tpl-sy-cut"] },
       { name: "Solution", head: "Four levels, one question each",
         lede: "I kept the drill-down's shape and added a fourth level. Each page answers one question before it offers the next click.",
         custom: ["tpl-sy-scrolly", "tpl-sy-ba", "tpl-sy-hot"] },
       { name: "Validation & outcome", head: "Customers used to stop at the run. Now they go one level further.",
-        lede: "The whole Knit team ran the new flow internally against real syncs before it went live for everyone on 11 March 2026. Then I used Heap to compare ten weeks of customer sessions on either side of the launch.",
+        lede: "The whole Knit team ran the new flow internally against real syncs before it went live for everyone on 11 March 2026. These numbers are for that version, V2. I used Heap to compare ten weeks of customer sessions on either side of the launch.",
         impact: [["1 in 4", "sessions on a sync run now open a single record (22.8%, 49 sessions). v1 had no record level at all."], ["39.9%", "of sessions on a sync job went on to open a run, up from 28.7%"]],
         after: ["tpl-sy-funnel", "tpl-sy-read"] },
+      { name: "V2.1", head: "V2.1: the problem comes to you",
+        lede: "V2 has the answer, but you still have to know which sync to open, which run to pick and which row to look for. V2.1 keeps the same four levels and does that looking for you. It's designed and prototyped, and not live yet.",
+        insights: [
+          ["A failing sync shows itself", "I left status off the list in V2, because a sync is a schedule and only a run can fail. The list now shows how the last run went. The logic still holds, and nobody has to open nine syncs to find the two that need them."],
+          ["Results people can read", "All Events Processed is now “Not all delivered”, and All Events Consumed is “Delivered”. The first was easy to read as success. An info icon still gives the old names."],
+          ["What to do about it", "V2 stopped at 404 Not Found. V2.1 explains it and says who has to act. The webhook belongs to the customer, so Knit can't fix it for them. It can tell them exactly what to check."]
+        ],
+        custom: ["tpl-sy-v21"] },
       { name: "AI workflow", head: "Where AI helped",
         ai: { steps: [["RESEARCH", "Behaviour and quotes side by side", "I used AI to read Heap funnels and Clarity sessions next to what customers said on calls, instead of keeping them in separate tabs."], ["DESIGN", "Quick directions, then a check on the build", "I gave Figma's AI agent the v1 screens and a brief, and got three layouts back to judge. That's how three directions fit into a two-week design window. Before release, I used it to compare the built screens with the Figma files."]], human: "What each level should answer, and what to cut, were decided with the founders and engineering. I also used AI to help set up the before-and-after Heap funnel; the choices about what to count were mine." } },
       { name: "Reflection", head: "Looking back",
-        reflect: { quote: "Ship the whole module, not half of it.", body: "Customers got a much clearer way to see their syncs, but to change one they still had to contact support. Create and edit belonged in the same release as sync history. To a customer, it's one job.", unsolved: ["Show each job's latest run status on the jobs list, so a failing job shows itself without a click.", "Ship the Logs changes together with Syncs next time, so both pages speak one language from launch day.", "Ship Edit Syncs, which is designed and ready, then alerts and data validation.", "Measure the drop in sync tickets with support's counts."] } }
+        reflect: { quote: "Ship the whole module, not half of it.", body: "Customers got a much clearer way to see their syncs, but to change one they still had to contact support. Create and edit belonged in the same release as sync history. To a customer, it's one job.", unsolved: ["Ship V2.1, then check whether people get from the list to the failing record faster.", "Ship the Logs changes together with Syncs next time, so both pages speak one language from launch day.", "Ship Edit Syncs, which is designed and ready, then alerts and data validation.", "Measure the drop in sync tickets with support's counts."] } }
     ]
   },
   {
@@ -2931,7 +2979,7 @@ function renderCases() {
         <div><span class="eyebrow">${c.kicker}</span><h1>${c.title}</h1><p class="lede">${c.lede}</p><div class="hero-meta"><span>${c.depth}</span><span class="rt"></span><span>${num} chapters</span></div>${c.proto ? `<p class="hero-proto"><a class="btn primary" href="${c.proto.href}" target="_blank" rel="noopener">${c.proto.label} <span class="arr">→</span></a></p>` : ""}</div>
         <aside class="tldr-card" aria-label="Summary" data-lens-title="Satisficing" data-lens="Most reviewers decide within a minute. This card gives them enough to decide well without reading another word."><span class="mono tl-k">THE 15-SECOND VERSION</span><dl>
           ${field("Role", t.role)}${field("Team", t.team)}${field("Timeline", t.timeline)}${field("Industry", t.industry, "ind")}${field("Problem", t.problem, "full")}</dl>
-          <div class="tl-result"><span class="mono">HEADLINE RESULT</span>${t.result ? `<b>${t.result}</b>` : (D ? `<b class="miss">Add your headline result</b>` : "")}</div></aside>
+          <div class="tl-result"><span class="mono">HEADLINE RESULT</span>${t.result ? `<b>${t.result}</b>${t.resultNote ? `<p class="tl-note">${t.resultNote}</p>` : ""}` : (D ? `<b class="miss">Add your headline result</b>` : "")}</div></aside>
       </div></header>
       <div class="case-cover"><div class="cover-stage" style="--tint:${c.tint}"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>${c.cover.url}</span></div><div class="sw-wrap"><div class="sw" data-screen="${c.cover.main}"></div>${c.cover.ring ? `<i class="cover-ring" style="left:${c.cover.ring[0]}%;top:${c.cover.ring[1]}%;width:${c.cover.ring[2]}%;height:${c.cover.ring[3]}%"></i><span class="cover-flag" style="left:${c.cover.ring[0] + c.cover.ring[2]}%;top:${c.cover.ring[1]}%">${c.cover.flag}</span>` : ""}</div></div>${c.cover.float ? `<div class="cover-float"><div class="frame bare"><div class="sw" data-screen="${c.cover.float}"></div></div></div>` : ""}</div>${D && !c.real ? `<p class="swap-note">Stand-in screens built in code. Replace with Figma exports before sharing.</p>` : (c.real ? `<p class="swap-note">${c.real}</p>` : "")}</div>
       <div class="cbody">${chapters}
