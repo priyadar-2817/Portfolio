@@ -702,7 +702,7 @@ body.case-open .sdots,body.case-open .sprog,body.case-open .tip{opacity:0;pointe
 .tldr-card .full{grid-column:1/-1}
 .tl-result{margin-top:16px;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}
 .tl-result .mono{font-size:12px;letter-spacing:.07em;opacity:.55}
-.tl-note,.tldr-card .full dd{text-wrap:balance}
+.tl-note,.tldr-card .full dd{text-wrap:pretty}
 .tl-note{margin:12px 0 0;font-size:14px;line-height:1.45;opacity:.8}
 .tl-result b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(26px,2.5vw,36px);line-height:1.08;margin-top:8px}
 .miss{opacity:.6;font-style:normal;border-bottom:1px dashed currentColor;display:inline-block}
@@ -835,7 +835,8 @@ h2.miss{opacity:.4;display:block;width:max-content;max-width:100%}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fn{--cb:#6E8FD0;--ca:#C9714C}}
 .fn-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:20px}
 .fn-top h4{margin:0;font-weight:500;font-size:17px}
-.fn-legend{display:flex;gap:16px;font-size:14px;color:var(--muted)}
+.fn-legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--muted)}
+.fn-legend span,.vis-cap span:last-child:not(:first-child){white-space:nowrap}
 .fn-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 .fn-row{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);gap:20px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
 .fn-row > div:first-child b{display:block;font-weight:500;font-size:15px}
@@ -847,6 +848,7 @@ h2.miss{opacity:.4;display:block;width:max-content;max-width:100%}
 .fn-bar.b i{background:var(--cb)}.fn-bar.a i{background:var(--ca)}
 .fn-bar em{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--ink);white-space:nowrap}
 .fn-bar.none i{width:0!important}
+.fn-bar.none{gap:0}
 .fn-bar.none em{color:var(--muted)}
 .fn-bar .tt{position:absolute;left:0;bottom:calc(100% + 6px);z-index:3;background:#16161D;color:#F3F3F7;font-size:12px;line-height:1.45;padding:8px 12px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
 .fn-bar:hover .tt,.fn-bar:focus .tt{opacity:1}
@@ -1172,7 +1174,7 @@ html[data-style="notebook"] .ch-grid{grid-template-columns:repeat(auto-fit,minma
 html[data-style="notebook"] .tldr-card{padding:18px 22px!important}
 html[data-style="notebook"] .tldr-card dl{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px 18px;margin-top:10px}
 html[data-style="notebook"] .tldr-card .full{grid-column:1/-1}
-@media (max-width:640px){html[data-style="notebook"] .tldr-card dl{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){html[data-style="notebook"] .tldr-card dl{grid-template-columns:1fr 1fr}html[data-style="notebook"] .tldr-card dl>:nth-child(3){grid-column:1/-1}}
 html[data-style="notebook"] .tldr-card dd{overflow-wrap:break-word;min-width:0}
 html{overflow-x:clip}
 .case-scroll{overflow-x:clip}
@@ -2767,7 +2769,7 @@ const CASES = [
     lede: "Knit moves data between its customers' products and other apps, on a schedule. I designed the first Syncs screens around the system, then redesigned them around what customers kept asking: which record broke, and where? V2 is live. V2.1 is next.",
     proto: { label: "Try the V2.1 prototype", href: "https://www.figma.com/proto/m0ffCIuT4M3mA8SwxLc43I/Knit-data-syncs-redesign?page-id=1%3A2&amp;node-id=3-570&amp;starting-point-node-id=3%3A570&amp;scaling=scale-down&amp;content-scaling=fixed&amp;hide-ui=1" },
     cover: { main: "syV21Run", url: "V2.1 prototype", ring: [21.5, 47.6, 75.9, 6.6], flag: "Record 101 · <b>404 Not Found</b> · at the webhook" },
-    tldr: { role: "Sole product designer. I designed v1 as well.", team: "2 founders, 2 engineers", timeline: "8 weeks: 2 weeks design, 6 weeks build. V2 live 11 Mar 2026", industry: "B2B SaaS · Integrations", problem: "Customers could see that a sync ran, but not which record failed, or where.", result: "40% of sync job sessions now go on to a run, up from 29%", resultNote: "About 9 customer companies used the new record page in its first 12 days." },
+    tldr: { role: "Sole product designer. I designed v1 as well.", team: "2 founders,<br>2 engineers", timeline: "8 weeks: 2 weeks design, 6 weeks build. V2 live 11 Mar 2026", industry: "B2B SaaS · Integrations", problem: "Customers could see a sync ran, but not which record failed, or where.", result: "40% of sync job sessions now go on to a run, up from 29%", resultNote: "About 9 customers used the new record page in its first 12 days." },
     chapters: [
       { name: "Context & problem", head: "Our first version answered the wrong question.",
         body: ["A sync job copies data on a schedule, for example employees from BambooHR to a customer's webhook. Each run moves hundreds or thousands of records, and every record makes two hops: into Knit, then out to the webhook.", "I designed v1 of these screens a few months after the web app launched. As a team, we modelled them on how engineering described the system: jobs, runs, events triggered and events consumed. It was accurate. It just wasn't what customers needed once they started relying on it to debug.", "Then Knit's client base grew, and so did the questions about syncs. Every question the screens couldn't answer turned into a ticket or a support call, and more and more of the team's time went into debugging customers' syncs for them. That's when a redesign became necessary.", "The drill-down from list to job to run already existed. The trouble was what each level showed."],
